@@ -13,3 +13,11 @@ Jenkins intial password - **DONT CHANGE IT, USE IT!**
 For login without password:
 
 <img width="1776" height="818" alt="image" src="https://github.com/user-attachments/assets/84b09960-4659-466f-91aa-3c64108d7ae5" />
+
+Golang not found in build:
+- you have to add golang path because app is installed via BREW
+
+`PATH = /usr/local/go/bin:/opt/homebrew/bin:$PATH`
+
+
+

@@ -9,7 +9,12 @@ https://youtu.be/I9ZtkgYZnOw?si=Lw8M33QrIF-eyKw9&t=741
 
 Adding reasoning
 
-<img src="https://github.com/user-attachments/assets/5e97dd65-15e3-4df3-991c-d6005aaf3bf7" />
+<img width="500px" src="https://github.com/user-attachments/assets/5e97dd65-15e3-4df3-991c-d6005aaf3bf7" />
 
 
 https://youtu.be/I9ZtkgYZnOw?si=N2XRctV9S-TZnQfX&t=937
+
+
+<img width="500px"  alt="image" src="https://github.com/user-attachments/assets/c5e91954-a7c0-4f2f-a7b5-b66811e66a7a" />
+
+https://youtu.be/I9ZtkgYZnOw?si=fM4xJxOAHFh19TYb&t=1353

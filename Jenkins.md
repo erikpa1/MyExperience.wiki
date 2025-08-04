@@ -2,9 +2,9 @@ Mac OS installation
 
 https://www.jenkins.io/download/lts/macos/
 
-1. brew install jenkins-lts
-2. brew services start jenkins-lts
-3. brew services restart jenkins-lts
+`1. brew install jenkins-lts`
+`2. brew services start jenkins-lts`
+`3. brew services restart jenkins-lts`
 
 Jenkins intial password - **DONT CHANGE IT, USE IT!**
 

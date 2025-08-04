@@ -17,7 +17,11 @@ For login without password:
 Golang not found in build:
 - you have to add golang path because app is installed via BREW
 
-`PATH = /usr/local/go/bin:/opt/homebrew/bin:$PATH`
+
+`PATH=/usr/local/go/bin:/opt/homebrew/bin:$PATH`
+
+<img width="892" height="321" alt="image" src="https://github.com/user-attachments/assets/d8bb6264-0db5-4395-b9be-a9b53d86c8ee" />
+
 
 
 

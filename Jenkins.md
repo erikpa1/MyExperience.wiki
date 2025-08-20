@@ -4,10 +4,13 @@ https://www.jenkins.io/download/lts/macos/
 
 `1. brew install jenkins-lts`
 
-`2. brew services start jenkins-lts`
+
+`2. brew services start jenkins-lts` //Start runs jenkins permanently
 
 `3. brew services restart jenkins-lts`
 
+
+`brew services run jenkins-lts` //Should run jenkins one time
 Jenkins intial password - **DONT CHANGE IT, USE IT!**
 
 /Users/<your.name>/.jenkins/secrets/initialAdminPassword

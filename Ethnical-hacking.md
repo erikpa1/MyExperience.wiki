@@ -8,3 +8,7 @@ Change password:
 (For kali linux default password is **kali**
 
 `passwd`
+
+Print working directory
+
+`pwd`

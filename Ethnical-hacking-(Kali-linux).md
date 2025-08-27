@@ -1,19 +1,19 @@
-Data source:
+**Data source:**
 
 https://www.youtube.com/watch?v=3Kq1MIfTWCE&t=33637s&ab_channel=freeCodeCamp.org
 
 
-Change password:
+**Change password:**
 
 (For kali linux default password is **kali**
 
 `passwd`
 
-Print working directory
+**Print working directory**
 
 `pwd`
 
-Print info about every file in directory:
+**Print info about every file in directory:**
 
 `ls -la`
 
@@ -23,19 +23,19 @@ Creat new file with predefined text:
 
 `echo "hello" > new.txt`
 
-Copy file
+**Copy file**
 
 `cp new.txt ./new1.txt`
 
-Move file
+**Move file**
 
 `mv new.txt ./new1.txt`
 
-Delete file 
+**Delete file **
 
 `rm new1.txt`
 
-Find file on disc:
+**Find file on disc:**
 
 ```
 1. sudo updatedb
@@ -44,7 +44,7 @@ Find file on disc:
 
 We have to update db because it indices file system.
 
-Get manual to any command
+**Get manual to any command**
 
 ```
 man [command]

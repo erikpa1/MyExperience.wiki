@@ -35,10 +35,12 @@ Delete file
 
 `rm new1.txt`
 
-Find file on disc
+Find file on disc:
 
-`1. sudo updatedb`
-`2. locate new.txt`
+```
+1. sudo updatedb
+2. locate new.txt
+```
 
 We have to update db because it indices file system.
 

@@ -44,8 +44,12 @@ Find file on disc:
 
 We have to update db because it indices file system.
 
+Get manual to any command
 
-
+```
+man [command]
+man ls
+```
 
 
 

@@ -23,4 +23,7 @@ Creat new file with predefined text:
 
 `echo "hello" > new.txt`
 
+Copy file
+
+`cp new.txt ./new1.txt`
 

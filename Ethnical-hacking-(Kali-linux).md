@@ -27,3 +27,11 @@ Copy file
 
 `cp new.txt ./new1.txt`
 
+Move file
+
+`mv new.txt ./new1.txt`
+
+Delete file 
+
+`rm new1.txt`
+

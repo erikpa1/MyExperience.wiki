@@ -19,6 +19,8 @@ Print info about every file in directory:
 
 <img width="385" height="134" alt="image" src="https://github.com/user-attachments/assets/52e5355d-991f-4bc4-9081-fbe6a72b3f64" />
 
+Creat new file with predefined text:
 
+`echo "hello" > new.txt`
 
 

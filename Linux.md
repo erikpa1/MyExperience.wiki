@@ -11,3 +11,6 @@
 # User management
 
 `adduser <username>`
+
+`cat /etc/passwd`
+

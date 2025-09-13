@@ -1,9 +1,11 @@
 # Commands
 
 `sudo su` - enter the root mode
+
 `pwd `- print working directory
 
 `ls -la` - list folders with permisions
+
 `chmod +x new.txt`
 
 # User management

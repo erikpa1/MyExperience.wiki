@@ -9,7 +9,9 @@ mongorestore --uri="mongodb+srv://<USERNAME>:<PASSWORD>@<MONGOURL>.global.mongoc
 ```
 mongodump --uri="mongodb+srv://<USERNAME>:<PASSWORD>@<MONGOURL>.global.mongocluster.cosmos.azure.com/?tls=true&authMechanism=SCRAM-SHA-256&retrywrites=false&maxIdleTimeMS=120000" --db <YOUR_DATABASE_NAME> --out ./<OUTPUT_FOLDER>
 ```
-
+```
+mongodump --uri="mongodb://localhost:27017/" --db <DB_NAME>--out ./<EXPORT_FOLDER>
+```
 
 
 

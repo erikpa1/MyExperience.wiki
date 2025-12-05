@@ -3,6 +3,8 @@
 
 https://www.youtube.com/watch?v=6ET3G7GiqZA
 
+**Default IP:** http://localhost:5678/
+
 # Trouble shooting
 
 ## Can't connect local ollama

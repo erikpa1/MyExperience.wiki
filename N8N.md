@@ -21,3 +21,13 @@ https://community.n8n.io/t/unable-to-connect-n8n-to-local-ollama-instance-econnr
 # Usage tutorial
 
 https://www.youtube.com/watch?v=GIZzRGYpCbM
+
+# Running as a service Windows
+
+```
+ nssm install MyDockerService "C:\Program Files\Docker\Docker\resources\bin\docker.exe" "run --rm --name my-container my-image"
+ nssm set MyDockerService AppDirectory "C:\Program Files\Docker\Docker\resources\bin"
+ nssm set MyDockerService DisplayName "My Docker Container Service"
+ nssm set MyDockerService Description "Runs my Docker container"
+ nssm set MyDockerService Start SERVICE_AUTO_START
+```

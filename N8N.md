@@ -25,7 +25,7 @@ https://www.youtube.com/watch?v=GIZzRGYpCbM
 # Running as a service Windows
 
 ```
- nssm install MyDockerService "C:\Program Files\Docker\Docker\resources\bin\docker.exe" "run --rm --name my-container my-image"
+ nssm install MyDockerService "C:\Program Files\Docker\Docker\resources\bin\docker.exe" "run start <CONTAINER_NAME>"
  nssm set MyDockerService AppDirectory "C:\Program Files\Docker\Docker\resources\bin"
  nssm set MyDockerService DisplayName "My Docker Container Service"
  nssm set MyDockerService Description "Runs my Docker container"

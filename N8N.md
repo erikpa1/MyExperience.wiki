@@ -32,5 +32,5 @@ https://www.youtube.com/watch?v=GIZzRGYpCbM
  nssm set MyDockerService Start SERVICE_AUTO_START
 ```
 
-<img width="1339" height="1380" alt="image" src="https://github.com/user-attachments/assets/16704976-f781-4ac3-acde-fc5de93f088c" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/16704976-f781-4ac3-acde-fc5de93f088c" />
 

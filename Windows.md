@@ -13,3 +13,18 @@ Source: https://learn.microsoft.com/en-us/answers/questions/2287432/(article)-re
 3. Golang defender exclusion:
 
 `Add-MpPreference -ExclusionPath "C:\Users\<user>\AppData\Local\Temp\go-build*"`
+
+Prevent Screen Lock
+
+```
+HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Personalization
+NoLockScreen 1
+```
+
+Disable Password on Wake/Lock
+
+```
+HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Power\PowerSettings\0e796bdb-100d-47d6-a2d5-f7d2daa51f51
+ACSettingIndex 0
+DCSettingIndex 0
+```

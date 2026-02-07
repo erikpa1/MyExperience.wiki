@@ -12,8 +12,11 @@ dtoverlay=dwc2
 bootfs/**cmdline.txt**
 ```
 //end of the line
-dtoverlay=dwc2
+modules-load=dwc2,g_ether
 ```
+<img width="1936" alt="image" src="https://github.com/user-attachments/assets/ead5fd00-4029-4a02-937c-ddde1c87f066" />
+
+
 2. create empty ssh file (no extension)
 boot/**ssh**
 

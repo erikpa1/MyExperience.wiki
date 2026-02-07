@@ -1,7 +1,11 @@
 
 # First installation
 
-Always remember your host name
+1. Download **Raspberry Pi Imager**
+
+https://www.raspberrypi.com/software/
+
+2. Install OS as you wish, but remember your host name for SSH and ping connection:
 
 <img width="1346" alt="image" src="https://github.com/user-attachments/assets/44615c32-abed-4ed1-b473-d0e969ba64ef" />
 

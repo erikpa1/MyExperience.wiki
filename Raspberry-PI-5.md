@@ -7,7 +7,7 @@ https://www.raspberrypi.com/software/
 
 2. Install OS as you wish, but remember your host name for SSH and ping connection:
 
-<img width="1346" alt="image" src="https://github.com/user-attachments/assets/44615c32-abed-4ed1-b473-d0e969ba64ef" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/44615c32-abed-4ed1-b473-d0e969ba64ef" />
 
 Also remember **user name** you are using!
 
@@ -29,13 +29,18 @@ bootfs/**cmdline.txt**
 //end of the line
 modules-load=dwc2,g_ether
 ```
-<img width="1936" alt="image" src="https://github.com/user-attachments/assets/ead5fd00-4029-4a02-937c-ddde1c87f066" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/ead5fd00-4029-4a02-937c-ddde1c87f066" />
 
 
 2. create empty ssh file (no extension)
 boot/**ssh**
 
-3. Ping the device
+3. You should see your berry as an gadget
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/88a3adee-5769-4934-84a6-4ee702611af1" />
+
+
+4. Ping the device
 
 ```
 ping berry1.local

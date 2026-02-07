@@ -9,6 +9,9 @@ bootfs/**config.txt**
 dtoverlay=dwc2
 ```
 
+<img height="218" alt="image" src="https://github.com/user-attachments/assets/2555caae-b336-4b3e-9f5a-a79706b7f692" />
+
+
 bootfs/**cmdline.txt**
 ```
 //end of the line

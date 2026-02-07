@@ -3,13 +3,13 @@
 
 1. to boot partition add:
 
-boot/**config.txt**
+bootfs/**config.txt**
 ```
 //end of the line
 dtoverlay=dwc2
 ```
 
-boot/**cmdline.txt**
+bootfs/**cmdline.txt**
 ```
 //end of the line
 dtoverlay=dwc2

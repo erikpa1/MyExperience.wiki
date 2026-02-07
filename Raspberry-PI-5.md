@@ -42,13 +42,16 @@ boot/**ssh**
 
 4. Ping the device
 
+<img width="984" height="480" alt="image" src="https://github.com/user-attachments/assets/9028a503-6de5-46b3-a8c9-d15668b5225b" />
+
+
 ```
-ping berry1.local
+ping 169.254.183.59
 ```
 
 Than you can try to connect with SSH
 
 ```
-ssh admin@berry1.local
+ssh admin@169.254.183.59
 ```
 

@@ -11,7 +11,19 @@ https://www.raspberrypi.com/software/
 
 Also remember **user name** you are using!
 
-# USB-C SSH for new Raspberry PI 5
+
+# Register Raspberry on your Wifi
+
+1. Create hostname (remember it)
+
+<img width="682" height="472" alt="image" src="https://github.com/user-attachments/assets/4189bd38-7a67-4b25-bcc3-c1a8168ff5d3" />
+
+2. Add wifi
+
+<img width="665" height="477" alt="image" src="https://github.com/user-attachments/assets/affd9257-6c21-4689-a2e4-5d6717f5f127" />
+
+
+# USB-C SSH for new Raspberry PI 5 - This was working a little bit strange
 
 1. to boot partition add:
 

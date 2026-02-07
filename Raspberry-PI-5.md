@@ -1,4 +1,11 @@
 
+# First installation
+
+Always remember your host name
+
+<img width="1346" alt="image" src="https://github.com/user-attachments/assets/44615c32-abed-4ed1-b473-d0e969ba64ef" />
+
+
 # USB-C SSH for new Raspberry PI 5
 
 1. to boot partition add:

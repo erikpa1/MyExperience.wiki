@@ -52,6 +52,6 @@ ping 169.254.183.59
 Than you can try to connect with SSH
 
 ```
-ssh admin@169.254.183.59
+ssh admin@berry1.local
 ```
 

@@ -9,6 +9,7 @@ https://www.raspberrypi.com/software/
 
 <img width="1346" alt="image" src="https://github.com/user-attachments/assets/44615c32-abed-4ed1-b473-d0e969ba64ef" />
 
+Also remember **user name** you are using!
 
 # USB-C SSH for new Raspberry PI 5
 
@@ -34,5 +35,15 @@ modules-load=dwc2,g_ether
 2. create empty ssh file (no extension)
 boot/**ssh**
 
+3. Ping the device
 
+```
+ping berry1.local
+```
+
+Than you can try to connect with SSH
+
+```
+ssh admin@berry1.local
+```
 

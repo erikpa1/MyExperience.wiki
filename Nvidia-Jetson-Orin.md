@@ -6,6 +6,10 @@ https://www.youtube.com/watch?v=BaRdpSXU6EM&t=936s
 
 https://etcher.balena.io/
 
+2. ISO image
+
+https://developer.nvidia.com/embedded/jetpack/downloads
+
 
 
 # On Mac Startup

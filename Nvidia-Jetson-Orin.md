@@ -1,5 +1,7 @@
 # MicroSD or SSD installation
 
+https://www.youtube.com/watch?v=f9lDqQ0QwOM
+
 https://www.youtube.com/watch?v=BaRdpSXU6EM&t=936s
 
 SDK manager - need special cabel

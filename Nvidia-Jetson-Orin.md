@@ -2,6 +2,10 @@
 
 https://www.youtube.com/watch?v=BaRdpSXU6EM&t=936s
 
+SDK manager - need special cabel
+
+https://www.youtube.com/watch?v=jiZ8iybZm1o
+
 1. Balena etcher for flashing
 
 https://etcher.balena.io/

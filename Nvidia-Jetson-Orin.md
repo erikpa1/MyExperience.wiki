@@ -10,6 +10,7 @@ https://etcher.balena.io/
 
 https://developer.nvidia.com/embedded/jetpack/downloads
 
+3. Flash the image to Micro SD card, SD card have to at least 64 GB - app will not boot without it.
 
 
 # On Mac Startup

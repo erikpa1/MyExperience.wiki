@@ -2,6 +2,12 @@
 
 https://www.youtube.com/watch?v=BaRdpSXU6EM&t=936s
 
+1. Balena etcher for flashing
+
+https://etcher.balena.io/
+
+
+
 # On Mac Startup
 
 After connection of Orin with USB-C you will see new device in the network.

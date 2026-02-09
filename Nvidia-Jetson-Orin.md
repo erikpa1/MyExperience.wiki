@@ -4,6 +4,13 @@ https://www.youtube.com/watch?v=f9lDqQ0QwOM
 
 https://www.youtube.com/watch?v=BaRdpSXU6EM&t=936s
 
+Nvidia .Zpi SD image link
+
+https://developer.nvidia.com/embedded/jetpack-sdk-622
+
+<img width="684" height="474" alt="image" src="https://github.com/user-attachments/assets/528ce82a-a478-4c8c-acf1-26128b34f0a9" />
+
+
 SDK manager - need special cabel
 
 https://www.youtube.com/watch?v=jiZ8iybZm1o

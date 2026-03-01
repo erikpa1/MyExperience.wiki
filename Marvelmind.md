@@ -30,5 +30,20 @@ After download you don't have to install there is an portable version
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/2da2eb94-a689-4a4d-8bf8-33c7cc61faa6" />
 
+# Setup of editor
+
+Most of the work is on youtube tutorial, but the most missleading is axis part. Be carefull there are modes for XZ and XY. If you switch it
+wrong, you will see only one line movement.
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/10a627ac-f7a4-4e6f-8862-bb337567ec11" />
+
+
+# Running to Infinity Twin
+
+```
+mmapi_exchange_client.exe --cp COM4
+```
+
+
 
 

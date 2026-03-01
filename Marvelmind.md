@@ -2,7 +2,7 @@
 
 1. On windows download STM32 driver for antena
 
-https://marvelmind.com/download/ad/
+https://marvelmind.com/download
 
 2. Download DfuSe software
 

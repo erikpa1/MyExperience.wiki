@@ -26,5 +26,9 @@ After download you don't have to install there is an portable version
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/dbfb8c51-9a8f-48b8-88c5-6ba1cc01456e" />
 
+4. After setup and reseting devices, click on adresses to restart devices.
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/2da2eb94-a689-4a4d-8bf8-33c7cc61faa6" />
+
 
 

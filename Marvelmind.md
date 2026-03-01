@@ -16,5 +16,7 @@ After download you don't have to install there is an portable version
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/48613b08-8bcc-4b80-84b5-ac1e067f6799" />
 
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/dbfb8c51-9a8f-48b8-88c5-6ba1cc01456e" />
+
 
 

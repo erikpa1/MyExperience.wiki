@@ -1,3 +1,9 @@
+# Experienced problems
+
+Try to connect devices in direct. Try to avaid docking device!
+
+If anything is not working, try to restart computer first.
+
 # First installation
 
 https://www.youtube.com/watch?v=Uj2_BGS1AjI

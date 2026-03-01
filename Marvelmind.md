@@ -1,5 +1,7 @@
 # First installation
 
+https://www.youtube.com/watch?v=Uj2_BGS1AjI
+
 1. On windows download STM32 driver for antena
 
 https://marvelmind.com/download

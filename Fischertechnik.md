@@ -10,3 +10,7 @@
 
 # Sorting_Line_AI.py 
 
+Sorting line can be found on:
+
+http://192.168.50.140:1880/ui/
+http://txt40-2lv1.local:1880/ui/

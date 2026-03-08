@@ -14,6 +14,8 @@ Fischer technik supports MQTT but problem is it's binded on port 127.0.0.1, not 
 
 But at first you have to get **root** user password. Go to http://[DEVICE_API]:1880 Node-Red server. Credentials are "ft:fischertechnik".
 
+<img width="1079" height="429" alt="image" src="https://github.com/user-attachments/assets/a973130a-b2df-444f-9e54-40c583884b11" />
+
 
 You have to change on device file
 

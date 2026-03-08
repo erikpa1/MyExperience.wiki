@@ -8,9 +8,15 @@
 2. sh ft@IPADRESS
 3. password is fischertechnik
 
+# Enable MQTT
+
+Fischer technik supports MQTT but problem is it's binded on port 127.0.0.1, not 0.0.0.0
+
+You have to change on device file
+
+```
+sudo vi /etc/mosquitto/mosquitto.conf
+```
+
 # Sorting_Line_AI.py 
 
-Sorting line can be found on:
-
-http://192.168.50.140:1880/ui/
-http://txt40-2lv1.local:1880/ui/

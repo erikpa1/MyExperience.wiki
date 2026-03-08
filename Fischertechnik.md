@@ -10,13 +10,17 @@
 
 # Enable MQTT
 
-Fischer technik supports MQTT but problem is it's binded on port 127.0.0.1, not 0.0.0.0
+Fischer technik supports MQTT but problem is it's binded on port 127.0.0.1, not 0.0.0.0.
 
 You have to change on device file
 
 ```
 sudo vi /etc/mosquitto/mosquitto.conf
 ```
+
+Around line 160 find bind_address 127.0.0.1
+
+and change it to bind_adress *0.0.0.0*
 
 # Sorting_Line_AI.py 
 

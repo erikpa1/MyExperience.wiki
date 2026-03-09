@@ -10,6 +10,8 @@
 
 # Enable MQTT
 
+For this you need OS version 3.1.11 which was in time of this only experimental and from fischertechnik they send me it on onedrive.
+
 Fischer technik supports MQTT but problem is it's binded on port 127.0.0.1, not 0.0.0.0.
 
 But at first you have to get **root** user password. Go to http://[DEVICE_API]:1880 Node-Red server. Credentials are "ft:fischertechnik".

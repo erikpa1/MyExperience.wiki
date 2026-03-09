@@ -23,7 +23,11 @@ You have to change on device file
 
 ```
 sudo vi /etc/mosquitto/mosquitto.conf
+
+sudo systemctl restart mosquitto
 ```
+
+If you have problem, learn VIM :D 
 
 Around line 160 find bind_address 127.0.0.1
 

@@ -28,3 +28,12 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Power\PowerSettings\0e796bdb-100d
 ACSettingIndex 0
 DCSettingIndex 0
 ```
+
+# God mode
+
+For creation of folder rename the folder to **GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}**
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/c45d5886-8917-47b2-94de-a85fc16595ed" />
+
+
+

@@ -42,6 +42,15 @@ msconfig
 
 <img width="580" height="392" alt="image" src="https://github.com/user-attachments/assets/4ef96945-a700-4bc5-aeba-ef54a03521ff" />
 
+# Windows animations performance
+
+Win + R
+
+sysdm.cpl
+
+<img width="470" height="514" alt="image" src="https://github.com/user-attachments/assets/f62a0f06-b930-4c0f-8dc9-309cee3c99fc" />
+
+<img width="467" height="619" alt="image" src="https://github.com/user-attachments/assets/7db54fc0-75b9-40af-8b4d-3b009becb898" />
 
 
 

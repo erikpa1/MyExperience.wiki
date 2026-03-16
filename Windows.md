@@ -35,5 +35,14 @@ For creation of folder rename the folder to **GodMode.{ED7BA470-8E54-465E-825C-9
 
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/c45d5886-8917-47b2-94de-a85fc16595ed" />
 
+# Stop all non microsoft services
+
+Win + R
+msconfig
+
+<img width="580" height="392" alt="image" src="https://github.com/user-attachments/assets/4ef96945-a700-4bc5-aeba-ef54a03521ff" />
+
+
+
 
 

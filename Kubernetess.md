@@ -5,7 +5,7 @@ https://www.youtube.com/watch?v=X48VuDVv0do&list=PPSV
 
 **Pod** - the smallest unit of kubernetess cluster.
 
-**Replicaset** - is managing replicas of the pod. 
+**Replicaset** - is managing replicas of the pod. In practice you don't have to create them, update, delete or manage in any way.
 
 # Installation on mac
 

@@ -37,10 +37,15 @@ kubectl create -h.  // -h help,
 ```
 ## Demo deployment - Ngingx
 
+Create deployment has all the information or blueprints to create the pod.
+The most basic (minimalistic) configuration for deployment - name and image to use
+
 ```
 kubectl create deployment nginx-depl --image=nginx
 kubeclt get deployment //to see list of deploymnets
 ```
+
+
 
 
 

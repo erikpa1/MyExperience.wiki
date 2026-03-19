@@ -25,3 +25,8 @@ kubectl get services
 kubectl get pod
 ```
 
+# Creating kubernetess components
+
+```
+kubectl create -h.  // -h help,
+```

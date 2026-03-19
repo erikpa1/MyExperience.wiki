@@ -3,7 +3,9 @@ https://www.youtube.com/watch?v=X48VuDVv0do&list=PPSV
 
 # Terminology
 
-**Pod** - the smallest unit of kubernetess cluster
+**Pod** - the smallest unit of kubernetess cluster.
+
+**Replicaset** - is managing replicas of the pod. 
 
 # Installation on mac
 
@@ -28,6 +30,7 @@ kubectl get nodes
 minikube status
 kubectl get services
 kubectl get pod
+kubectl get replicaset
 ```
 
 # Creating kubernetess components

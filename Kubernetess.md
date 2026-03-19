@@ -39,7 +39,9 @@ kubectl create -h.  // -h help,
 
 ```
 kubectl create deployment nginx-depl --image=nginx
+kubeclt get deployment //to see list of deploymnets
 ```
+
 
 
 

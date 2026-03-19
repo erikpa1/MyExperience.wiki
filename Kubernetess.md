@@ -1,25 +1,27 @@
-# Test on Mac
 
-## Installation
+
+# Installation on mac
 
 ```
 brew install minikube
 brew install docker
 ```
 
-## Starting
+# Starting
 
 ```
 minikube start --vm-driver=docker
 
 ```
 
-## While running
+# Debugging
 
-### Getting status of running nodes 
+## Getting status of running nodes 
 
 ```
 kubectl get nodes
 minikube status
+kubectl get services
+kubectl get pod
 ```
 

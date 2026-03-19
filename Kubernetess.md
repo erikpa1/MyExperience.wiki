@@ -31,6 +31,9 @@ minikube status
 kubectl get services
 kubectl get pod
 kubectl get replicaset
+
+kubectl logs [podname]
+kubectl describe pod [podname]
 ```
 
 # Creating kubernetess components
@@ -46,8 +49,21 @@ The most basic (minimalistic) configuration for deployment - name and image to u
 ```
 kubectl create deployment nginx-depl --image=nginx
 kubeclt get deployment //to see list of deploymnets
+kubectl logs nginx-depl-[podname]
+```
+### Edit deployment
+
+```
+kubectl edit deployment nginx-depl
 ```
 
+## Demo deployment - Mongo
+
+
+```
+kubectl create deployment mongo-depl --image=mongo
+kubectl logs mongo-depl-[podname]
+```
 
 
 

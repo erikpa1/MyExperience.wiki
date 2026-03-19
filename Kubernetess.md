@@ -4,7 +4,7 @@
 
 ```
 brew install minikube
-brew install hyperkit
+brew install docker
 ```
 
 ## Running

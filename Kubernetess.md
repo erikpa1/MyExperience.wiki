@@ -10,6 +10,6 @@ brew install docker
 ## Running
 
 ```
-minikube start --vm-driver=hyperkit
+minikube start --vm-driver=docker
 
 ```

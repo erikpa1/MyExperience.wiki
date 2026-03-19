@@ -1,4 +1,9 @@
+Source tutorial
+https://www.youtube.com/watch?v=X48VuDVv0do&list=PPSV
 
+# Terminology
+
+**Pod** - the smallest unit of kubernetess cluster
 
 # Installation on mac
 
@@ -30,3 +35,12 @@ kubectl get pod
 ```
 kubectl create -h.  // -h help,
 ```
+## Demo deployment - Ngingx
+
+```
+kubectl create deployment nginx-depl --image=nginx
+```
+
+
+
+

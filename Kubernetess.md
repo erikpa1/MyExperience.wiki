@@ -20,5 +20,6 @@ minikube start --vm-driver=docker
 
 ```
 kubectl get nodes
+minikube status
 ```
 

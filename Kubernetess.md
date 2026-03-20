@@ -89,6 +89,10 @@ kubectl get pod // you should see Pod in status [Terminating]
 kubectl apply -f nginx-deployment.yaml
 ```
 
+Demo kubernetess file:
+
+http://kubernetes.io/docs/tasks/run-application/run-stateless-application-deployment/
+
 
 
 

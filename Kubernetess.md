@@ -91,7 +91,22 @@ kubectl apply -f nginx-deployment.yaml
 
 Demo kubernetess file:
 
-http://kubernetes.io/docs/tasks/run-application/run-stateless-application-deployment/
+http://kubernetes.io/docs/tasks/run-application/run-stateless-application-deployment
+
+Kubernetess file has following structure:
+
+1. metadata
+2. specification
+3. status - automatically generated and added by Kubernetess
+
+Types of file:
+- component
+- service
+
+
+
+
+
 
 
 

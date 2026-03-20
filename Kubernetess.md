@@ -37,6 +37,8 @@ kubectl get pod -o wide //more concrete pod info
 kubectl get replicaset
 
 kubectl get deployment [deployment] -o yaml
+kubectl get deployment [deployment] -o yaml > [savefilename.yaml]
+
 
 kubectl logs [podname]
 kubectl describe pod [podname]

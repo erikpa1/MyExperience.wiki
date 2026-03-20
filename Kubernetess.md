@@ -72,6 +72,7 @@ kubectl logs mongo-depl-[podname]
 
 ```
 kubectl exec -it [podname] -- bin/bash
+exit //for leaving container
 ```
 
 

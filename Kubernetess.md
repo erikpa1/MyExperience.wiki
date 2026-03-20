@@ -83,6 +83,11 @@ kubectl delete deployment [deployment]
 kubectl get pod // you should see Pod in status [Terminating]
 ```
 
+# Apply config file
+
+```
+kubectl apply -f nginx-deployment.yaml
+```
 
 
 

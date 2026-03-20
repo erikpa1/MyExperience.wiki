@@ -1,4 +1,5 @@
 Source tutorial
+
 https://www.youtube.com/watch?v=X48VuDVv0do&list=PPSV
 
 # Terminology
@@ -65,6 +66,13 @@ kubectl create deployment mongo-depl --image=mongo
 kubectl logs mongo-depl-[podname]
 ```
 
+# Exec
+
+**-it** - means interactive terminal
+
+```
+kubectl exec -it [podname] -- bin/bash
+```
 
 
 

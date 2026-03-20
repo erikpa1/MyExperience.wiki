@@ -35,6 +35,7 @@ kubectl get replicaset
 
 kubectl logs [podname]
 kubectl describe pod [podname]
+kubectl descripe service [service name]
 ```
 
 # Creating kubernetess components

@@ -30,7 +30,10 @@ minikube start --vm-driver=docker
 kubectl get nodes
 minikube status
 kubectl get services
+
 kubectl get pod
+kubectl get pod -o wide //more concrete pod info
+
 kubectl get replicaset
 
 kubectl logs [podname]

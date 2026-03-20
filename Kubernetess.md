@@ -75,6 +75,14 @@ kubectl exec -it [podname] -- bin/bash
 exit //for leaving container
 ```
 
+# Deleting
+
+```
+kubectl get deployment
+kubectl delete deployment [deployment]
+kubectl get pod // you should see Pod in status [Terminating]
+```
+
 
 
 

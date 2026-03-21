@@ -133,4 +133,9 @@ kubens // list kubernetess namespaces
 
 Component which should be used in produciton. Instead of direct expose to the service.
 
+**--watch** - to not refresh table, this one waits, and refresh console for you...
+
+```
+kubectl get ingress -n kubernetes-dashboard --watch
+```
 

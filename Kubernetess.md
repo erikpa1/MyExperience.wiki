@@ -120,6 +120,16 @@ kubectrl api-resources --namespaced=false //shows resources without namespace
 kubectrl api-resources --namespaced=true 
 ```
 
+# Utilities and plugins
+
+## kubectx
+
+```
+brew install kubectx
+kubens // list kubernetess namespaces
+```
+
+
 
 
 

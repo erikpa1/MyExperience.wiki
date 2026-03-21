@@ -143,4 +143,7 @@ kubectl get ingress -n kubernetes-dashboard --watch
 
 Package manager for kuberneters.
 
+## Tiller 
+
+Keeps histroy of helm charts executions.
 

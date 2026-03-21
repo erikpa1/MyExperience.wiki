@@ -145,5 +145,5 @@ Package manager for kuberneters.
 
 ## Tiller 
 
-Keeps histroy of helm charts executions.
+Keeps histroy of helm charts executions. **Removed in Helm 3.**
 

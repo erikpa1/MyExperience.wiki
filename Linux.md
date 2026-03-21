@@ -16,3 +16,11 @@
 
 `cat /etc/shadow`
 
+# Formatting
+
+**-n** - omits the trailing newline added at the end of the output
+```
+echo -n "My text" | base64
+``` 
+
+

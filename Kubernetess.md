@@ -111,11 +111,14 @@ Kubernetess file has following structure:
 
 Types of file:
 - component
-- service
+- service - opens component to the outer world
 
+# Namespaces
 
-
-
+```
+kubectrl api-resources --namespaced=false //shows resources without namespace
+kubectrl api-resources --namespaced=true 
+```
 
 
 

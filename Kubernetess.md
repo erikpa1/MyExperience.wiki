@@ -43,6 +43,8 @@ kubectl get deployment [deployment] -o yaml > [savefilename.yaml]
 kubectl logs [podname]
 kubectl describe pod [podname]
 kubectl descripe service [service name]
+
+kubectl get all
 ```
 
 # Creating kubernetess components

@@ -139,3 +139,8 @@ Component which should be used in produciton. Instead of direct expose to the se
 kubectl get ingress -n kubernetes-dashboard --watch
 ```
 
+# Helm 
+
+Package manager for kuberneters.
+
+

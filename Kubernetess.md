@@ -129,8 +129,8 @@ brew install kubectx
 kubens // list kubernetess namespaces
 ```
 
+# Ingress
 
-
-
+Component which should be used in produciton. Instead of direct expose to the service.
 
 

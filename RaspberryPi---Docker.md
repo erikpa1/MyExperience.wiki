@@ -22,5 +22,28 @@ sudo systemctl restart nginx // hard reset
 sudo systemctl reload nginx // graceful reset
 sudo systemctl disable nginx // disable on startup
 
+```
+# Change default config
 
+```
+sudo nano /etc/nginx/sites-available/default
+
+server {
+    listen 80;
+    server_name your_domain_or_ip;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+
+    # Your new API route rule
+    location /api/ {
+        proxy_pass http://localhost:3000; # Change 3000 to your app's port
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+}
 ```

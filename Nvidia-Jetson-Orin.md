@@ -44,5 +44,15 @@ nemoclaw turtleassistant connect
 openclaw --version
 openclaw tui //oens claw interface
 ```
+Use OpenShell:
+
+```
+openshell term
+```
+
+<img width="693" height="536" alt="image" src="https://github.com/user-attachments/assets/888b3a3f-88bb-4a0f-b4ad-ac0209911dd0" />
+
+
+
 
 

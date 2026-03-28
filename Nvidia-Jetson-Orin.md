@@ -23,3 +23,21 @@ Known issues:
 * you can't boot orin on smart monitor like Samsung Odyssey - it can't load bootload screen because 800 x 600 resolution.
 * you need at least 64 GB SD card
 * **FIRST** you plugin in display port - **SECOND** you turn on jetson 
+
+# NemoClaw installation
+
+Tutorial reference: https://www.youtube.com/watch?v=g2fzaLKNRLs
+
+
+After installation:
+
+
+**turtleassistant** is name of my container
+
+```
+nemoclaw turtleassistant connect
+openclaw --version
+openclaw tui //oens claw interface
+```
+
+

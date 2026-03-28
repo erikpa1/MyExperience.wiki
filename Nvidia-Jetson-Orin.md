@@ -1,5 +1,10 @@
-# MicroSD or SSD installation
 
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/aa4f24b6-f71d-4007-a625-da73b52f3fbb" />
+
+
+
+# MicroSD or SSD installation
 
 https://www.youtube.com/watch?v=BaRdpSXU6EM&t=936s
 

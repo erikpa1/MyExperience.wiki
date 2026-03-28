@@ -43,6 +43,8 @@ After installation:
 nemoclaw turtleassistant connect
 openclaw --version
 openclaw tui //oens claw interface
+
+openclaw dashboard --no-open //open WEB based dashboard
 ```
 Use OpenShell:
 

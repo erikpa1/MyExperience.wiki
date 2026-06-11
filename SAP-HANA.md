@@ -1,3 +1,11 @@
+# BTP
+
+BTP - starting point to SAP Business Solutions
+
+Provides, administrative tools to organize accounts, security, services. Everything to configure environment.
+
+https://www.youtube.com/watch?v=CFLW2hrsbUc
+
 # BTP Trial
 
 1. Create an SAP account at sap.com (the "Log On / Register" link). If you've ever had an SAP user (a P/S/C/D/I number) you can reuse it. - **You have to verify telephone number first!**

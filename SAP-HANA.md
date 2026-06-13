@@ -12,3 +12,9 @@ https://www.youtube.com/watch?v=CFLW2hrsbUc
 1. Go for: https://cockpit.hanatrial.ondemand.com/trial
 1. Create trial account
 1. In the cockpit, open your trial subaccount, then go to Instances and Subscriptions and create a new SAP HANA Cloud instance using SAP HANA Cloud Central.
+
+# ABAP environment
+
+<img width="1663" height="985" alt="image" src="https://github.com/user-attachments/assets/ba70a76e-bf9e-4f5d-9aa0-4d3c49d81be5" />
+
+

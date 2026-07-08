@@ -1,0 +1,59 @@
+TODO:
+
+1. install docker - mac
+2. create docker image - golang server
+3. install docker on ubuntu
+4. pull image from cmd
+5. install image from ZIP
+6. Try docker on Raspberi PI
+
+# Install docker
+
+```
+sudo apt install docker.io
+docker run -d -p 27017:27017 --name mongo mongo:8
+```
+
+# Install app service
+
+## Edit service file
+
+```
+/etc/systemd/system/<SERVICE_NAME>.service
+```
+
+##
+
+```
+[Unit]
+Description=My Go application
+After=network.target
+
+[Service]
+Type=simple
+User=erik
+WorkingDirectory=/home/erik/myapp
+ExecStart=/home/erik/myapp/main
+Restart=on-failure
+RestartSec=5
+
+# Environment variables — option A: inline
+Environment="PORT=8080"
+Environment="MONGO_URI=mongodb://localhost:27017"
+
+# Option B: load from a file
+EnvironmentFile=/home/erik/myapp/.env
+
+[Install]
+WantedBy=multi-user.target
+```
+## Reset and start service
+
+```
+sudo systemctl daemon-reload
+sudo systemctl enable --now <SERVICE_NAME>
+```
+
+
+
+

@@ -54,6 +54,13 @@ sudo systemctl daemon-reload
 sudo systemctl enable --now <SERVICE_NAME>
 ```
 
+## Usefull commands
+
+```
+systemctl status main
+journalctl -u <SERVICE_NAME> -f      # follow logs (stdout/stderr go here)
+sudo systemctl restart <SERVICE_NAME>
+```
 
 
 

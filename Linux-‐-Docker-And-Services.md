@@ -91,3 +91,25 @@ sudo apt get unzip
 unzip "<FILE>.zip"
 ```
 
+# Executables
+
+## Problem with running executable
+
+1. Check executable type
+
+```
+file ./yourfile
+```
+
+2. if error sudo: ./goproxy: command not found or permission denied
+
+```
+chmod +x ./goproxy
+sudo ./goproxy
+```
+
+
+
+
+
+

@@ -22,6 +22,7 @@ docker start mongo
 
 ```
 sudo nano /etc/systemd/system/<SERVICE_NAME>.service
+sudo micro /etc/systemd/system/<SERVICE_NAME>.service
 
 ```
 
@@ -104,8 +105,8 @@ file ./yourfile
 2. if error sudo: ./goproxy: command not found or permission denied
 
 ```
-chmod +x ./goproxy
-sudo ./goproxy
+chmod +x ./<EXE_NAME>
+sudo ./<EXE_NAME>
 sudo setcap 'cap_net_bind_service=+ep' /path/to/your-binary
 ```
 

@@ -12,6 +12,8 @@ TODO:
 ```
 sudo apt install docker.io
 docker run -d -p 27017:27017 --name mongo mongo:8
+docker update --restart unless-stopped mongo
+docker start mongo
 ```
 
 # Install app service
@@ -20,6 +22,7 @@ docker run -d -p 27017:27017 --name mongo mongo:8
 
 ```
 /etc/systemd/system/<SERVICE_NAME>.service
+
 ```
 
 ##

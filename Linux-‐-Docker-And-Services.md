@@ -77,7 +77,17 @@ systemctl show myservice -p EnvironmentFiles
 systemctl cat myservice
 ```
 
+### Print env variable
 
+```
+echo "$MY_VAR"
+printenv MY_VAR
+```
 
+### Unzip
 
+```
+sudo apt get unzip
+unzip "<FILE>.zip"
+```
 

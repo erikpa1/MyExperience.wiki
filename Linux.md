@@ -27,7 +27,14 @@ echo -n "My text" | base64
 
 ## SSH port forwarding
 
+```
 ssh -L 18789:127.0.0.1:18789 <username>@<device.ip>
+```
 
+## Checking running services on port
+
+```
+sudo ss -tlnp | grep :80
+```
 
 

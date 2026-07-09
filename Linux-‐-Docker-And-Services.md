@@ -106,6 +106,7 @@ file ./yourfile
 ```
 chmod +x ./goproxy
 sudo ./goproxy
+sudo setcap 'cap_net_bind_service=+ep' /path/to/your-binary
 ```
 
 

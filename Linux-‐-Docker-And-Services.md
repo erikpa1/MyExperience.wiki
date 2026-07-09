@@ -21,7 +21,7 @@ docker start mongo
 ## Edit service file
 
 ```
-/etc/systemd/system/<SERVICE_NAME>.service
+sudo nano /etc/systemd/system/<SERVICE_NAME>.service
 
 ```
 

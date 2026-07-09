@@ -107,10 +107,14 @@ file ./yourfile
 ```
 chmod +x ./<EXE_NAME>
 sudo ./<EXE_NAME>
+
+#This is for running 443
 sudo setcap 'cap_net_bind_service=+ep' /path/to/your-binary
 ```
 
+3. Unzip permission
 
+When you copy executable with ssh you have to add it separate permissions. But when unziping executable executable receives permissions of user.
 
 
 

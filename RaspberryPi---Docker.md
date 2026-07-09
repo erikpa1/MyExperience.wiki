@@ -26,6 +26,7 @@ sudo systemctl disable nginx // disable on startup
 # Change default config
 
 ```
+code /etc/nginx/sites-available/default #open in visual studio code
 sudo nano /etc/nginx/sites-available/default
 
 server {

@@ -48,3 +48,12 @@ server {
     }
 }
 ```
+
+# Debug nginx
+
+```
+sudo nginx -t
+systemctl status nginx.service
+journalctl -xeu nginx.service | tail -30
+
+```

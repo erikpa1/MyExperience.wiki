@@ -59,11 +59,25 @@ sudo systemctl enable --now <SERVICE_NAME>
 
 ## Usefull commands
 
+### Status and restart
 ```
 systemctl status main
 journalctl -u <SERVICE_NAME> -f      # follow logs (stdout/stderr go here)
+
+sudo systemctl daemon-reload
 sudo systemctl restart <SERVICE_NAME>
 ```
+
+### Check service config
+
+```
+systemctl show myservice -p Environment
+systemctl show myservice -p EnvironmentFiles
+# or see the full unit definition:
+systemctl cat myservice
+```
+
+
 
 
 

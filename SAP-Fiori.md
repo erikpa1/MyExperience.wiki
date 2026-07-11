@@ -55,6 +55,12 @@ Edit views
 
 <img width="1470" alt="image" src="https://github.com/user-attachments/assets/27aa2a5c-ab70-45d0-96f7-f3ea57aa5eac" />
 
+# Visual Studio Code development
+
+```
+npm i -g @sap/cds-dk 
+```
+
 
 
 

@@ -78,4 +78,9 @@ echo 'export PATH="$HOME/.npm-global/bin:$PATH"' >> ~/.zshrc
 source ~/.zshrc
 ```
 
+Install VS code for Template Wizard
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/06d45848-2b7b-4165-9d2a-d4cde78c9a53" />
+
+
 

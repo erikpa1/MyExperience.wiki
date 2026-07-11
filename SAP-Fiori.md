@@ -71,5 +71,11 @@ code --install-extension humao.rest-client        # for REST requests
 code --install-extension dbaeumer.vscode-eslint   # for linting
 ```
 
+If you have problem to find CDS on mac you have to add NMP global package
+
+```
+echo 'export PATH="$HOME/.npm-global/bin:$PATH"' >> ~/.zshrc
+source ~/.zshrc
+```
 
 

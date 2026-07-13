@@ -43,7 +43,9 @@ sudo ss -tlnp | grep :80
 # File size
 ls -lh image.png
 
+
 # Dimensions (width x height) — needs ImageMagick
+sudo apt install graphicsmagick-imagemagick-compat
 identify image.png
 ```
 

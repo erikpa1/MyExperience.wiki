@@ -37,4 +37,14 @@ ssh -L 18789:127.0.0.1:18789 <username>@<device.ip>
 sudo ss -tlnp | grep :80
 ```
 
+## Workign with images
+
+```
+# File size
+ls -lh image.png
+
+# Dimensions (width x height) — needs ImageMagick
+identify image.png
+```
+
 

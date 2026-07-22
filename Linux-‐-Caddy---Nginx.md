@@ -112,6 +112,14 @@ sudo docker-compose up -d
 sudo docker-compose logs -f caddy
 ```
 
+For Caddyfile reload use>
+
+```
+sudo docker-compose down
+sudo docker-compose up -d
+sudo docker-compose logs -f caddy
+```
+
 Check hosts folder:
 
 ```

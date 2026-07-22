@@ -109,8 +109,8 @@ Caddyfile:
 Than run:
 
 ```
-docker compose up -d
-docker compose logs -f caddy
+docker-compose up -d
+docker-compose logs -f caddy
 ```
 
 

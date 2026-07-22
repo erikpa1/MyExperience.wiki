@@ -70,6 +70,7 @@ mkdir caddy-proxy
 cd caddy-proxy
 
 nano docker-compose.yml
+nano Caddyfile
 ..
 ```
 
@@ -91,5 +92,14 @@ services:
 volumes:
   caddy_data:
   caddy_config:
+```
+
+Caddyfile:
+
+```
+localhost {
+    tls internal
+    reverse_proxy host.docker.internal:8080
+}
 ```
 

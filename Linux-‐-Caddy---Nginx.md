@@ -110,4 +110,11 @@ sudo docker-compose up -d
 sudo docker-compose logs -f caddy
 ```
 
+Check hosts folder:
+
+```
+sudo docker exec -it caddy-proxy_caddy_1 cat /etc/hosts
+```
+
+
 

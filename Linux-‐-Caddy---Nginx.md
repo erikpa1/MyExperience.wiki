@@ -1,4 +1,7 @@
-# Docker
+
+# Nginx
+
+## Docker
 
 ``` 
 sudo apt update //checks packages
@@ -8,7 +11,7 @@ curl -ssl https://get.docker.com | sh
 ```
 
 
-# Raw Nginx
+## Raw Nginx
 
 ```
 sudo apt install nginx
@@ -49,7 +52,7 @@ server {
 }
 ```
 
-# Debug nginx
+## Debug nginx
 
 ```
 sudo nginx -t
@@ -57,3 +60,36 @@ systemctl status nginx.service
 journalctl -xeu nginx.service | tail -30
 
 ```
+
+# Caddy
+
+```
+sudo docker pull caddy
+
+mkdir caddy-proxy
+cd caddy-proxy
+
+nano docker-compose.yml
+..
+```
+
+Add to file:
+
+```
+services:
+  caddy:
+    image: caddy:latest
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  caddy_data:
+  caddy_config:
+```
+

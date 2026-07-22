@@ -97,9 +97,20 @@ volumes:
 Caddyfile:
 
 ```
-localhost {
-    tls internal
+{
+    email erik.palencik@mymail.com
+}
+
+<DOMAIN_NAME> {
     reverse_proxy host.docker.internal:8080
 }
 ```
+
+Than run:
+
+```
+docker compose up -d
+docker compose logs -f caddy
+```
+
 

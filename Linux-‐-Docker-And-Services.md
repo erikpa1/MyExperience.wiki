@@ -16,6 +16,17 @@ docker update --restart unless-stopped mongo
 docker start mongo
 ```
 
+# Minimal docker run example 
+
+Node JS express
+
+```
+sudo docker run --rm -p 3000:3000 node:22-alpine node -e "require('http').createServer((req,res)=>res.end('Hello World\n')).listen(3000)"
+```
+
+
+
+
 # Install app service
 
 ## Edit service file

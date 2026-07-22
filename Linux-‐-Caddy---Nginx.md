@@ -26,7 +26,7 @@ sudo systemctl reload nginx // graceful reset
 sudo systemctl disable nginx // disable on startup
 
 ```
-# Change default config
+## Change default config
 
 ```
 code /etc/nginx/sites-available/default #open in visual studio code

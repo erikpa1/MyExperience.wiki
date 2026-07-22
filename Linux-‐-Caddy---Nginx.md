@@ -97,9 +97,6 @@ volumes:
 Caddyfile:
 
 ```
-{
-    email erik.palencik@mymail.com
-}
 
 <DOMAIN_NAME> {
     reverse_proxy host.docker.internal:8080

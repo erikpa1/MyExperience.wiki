@@ -1,4 +1,7 @@
-# Mongo store
+
+# Backup management
+
+## Mongo store
 
 This is for Azure Cosmos MongoDB
 ```
@@ -10,7 +13,7 @@ This is for local
 mongorestore --uri="mongodb://localhost:27017/" ./<FolderWithDbFolders>
 ```
 
-# Mongo dump
+## Mongo dump
 
 ```
 mongodump --uri="mongodb+srv://<USERNAME>:<PASSWORD>@<MONGOURL>.global.mongocluster.cosmos.azure.com/?tls=true&authMechanism=SCRAM-SHA-256&retrywrites=false&maxIdleTimeMS=120000" --db <YOUR_DATABASE_NAME> --out ./<OUTPUT_FOLDER>

@@ -70,6 +70,7 @@ cd /etc/nginx/sites-available/    # Debian/Ubuntu
 
 sudo micro <NGING_CONFIG_FILE>
 
+sudo systemctl reload nginx
 ```
 
 

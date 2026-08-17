@@ -61,6 +61,18 @@ journalctl -xeu nginx.service | tail -30
 
 ```
 
+List existing nginx configs:
+
+```
+nginx -t          # shows which config file is in use
+ls /etc/nginx/sites-available/    # Debian/Ubuntu
+cd /etc/nginx/sites-available/    # Debian/Ubuntu
+
+sudo micro <NGING_CONFIG_FILE>
+
+```
+
+
 # Caddy
 
 ```
@@ -73,6 +85,10 @@ nano docker-compose.yml
 nano Caddyfile
 ..
 ```
+
+
+
+
 
 Add to file:
 

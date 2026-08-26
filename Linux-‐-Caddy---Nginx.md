@@ -73,6 +73,34 @@ sudo micro <NGING_CONFIG_FILE>
 sudo systemctl reload nginx
 ```
 
+## Nginx 502.html
+
+Create folder for HTML file:
+
+```
+mkdir -p /var/www/errors
+cp 502.html /var/www/errors/
+chmod 755 /var/www/errors
+chmod 644 /var/www/errors/502.html
+```
+
+For every server add:
+
+```
+error_page 502 503 504 /502.html;
+
+location = /502.html {
+    root /var/www/errors;
+    internal;
+}
+```
+
+Restart nginx:
+
+```
+nginx -t && systemctl reload nginx
+```
+
 
 # Caddy
 

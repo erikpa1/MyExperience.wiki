@@ -13,6 +13,12 @@ This is for local
 mongorestore --uri="mongodb://localhost:27017/" ./<FolderWithDbFolders>
 ```
 
+GZIP archive
+
+```
+ mongorestore --uri="mongodb://localhost:27017" --archive=./<FILENAME>.archive --nsFrom="<OLD_DB>.*" --nsTo="<NEW_DB>.*" --gzip
+```
+
 ## Mongo dump
 
 ```

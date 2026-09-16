@@ -3,8 +3,7 @@
 This wiki contains my experience, with software and different technologies, basically step by step guides, with problems appeared in my life.
 
 ## Pages
-* [[Azure DevOps]] - Step-by-step instructions to set up the project locally.
-* [[Azure DevOps]]
+* [[Azure DevOps]] - Configuration of Azure DevOps paltform
 * [[Brew]]
 * [[Claude]]
 * [[DNS]]

@@ -78,6 +78,8 @@ journalctl -u <SERVICE_NAME> -f      # follow logs (stdout/stderr go here)
 
 sudo systemctl daemon-reload
 sudo systemctl restart <SERVICE_NAME>
+
+journalctl -u <APPNAME> -n 200 --no-pager      # last 200 lines
 ```
 
 ### Check service config
@@ -87,6 +89,8 @@ systemctl show myservice -p Environment
 systemctl show myservice -p EnvironmentFiles
 # or see the full unit definition:
 systemctl cat myservice
+
+
 ```
 
 ### Print env variable

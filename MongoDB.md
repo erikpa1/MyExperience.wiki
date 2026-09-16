@@ -65,7 +65,7 @@ Restart the service
 # Mongo DB ubuntu docker
 
 ```
-docker run -d --name mongodb --restart unless-stopped -p 127.0.0.1:27017:27017 -v mongodb-data:/data/db mongodb/mongodb-community-server:latest
+docker run -d  --name mongodb7  --restart unless-stopped  -p 127.0.0.1:27017:27017  -v mongodb-data7:/data/db mongo:7.0
 ```
 
 

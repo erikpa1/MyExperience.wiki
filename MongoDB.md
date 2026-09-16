@@ -60,8 +60,12 @@ Use connection string:
 mongodb://<USER_NAME>:<PASSWORD>@localhost:27017/<DATABASE_NAME>?authSource=<DATABASE_NAME>
 ```
 
-
 Restart the service
 
+# Mongo DB ubuntu docker
+
+```
+docker run -d \ --name mongodb \ --restart unless-stopped \ -p 127.0.0.1:27018:27017 \ -v mongodb-data:/data/db \ mongodb/mongodb-community-server:late
+```
 
 

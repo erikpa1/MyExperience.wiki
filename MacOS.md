@@ -26,3 +26,9 @@ Reinstall Xcode
 sudo rm -rf /Library/Developer/PrivateFrameworks/CoreDevice.framework
 ```
 Reopen XCode
+
+
+Windows like keyboard layout:
+
+<img width="746" height="478" alt="image" src="https://github.com/user-attachments/assets/6f5472e0-b688-4e2b-8519-072d103ab230" />
+

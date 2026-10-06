@@ -12,12 +12,34 @@ curl -fsSL https://www.mongodb.org/static/pgp/server-8.0.asc | sudo gpg -o /usr/
 echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-8.0.gpg ] https://repo.mongodb.org/apt/ubuntu noble/mongodb-org/8.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-8.2.list
 
 # Installation 
-
 sudo apt install -y mongodb-org
-
 mongod --version
 
+sudo systemctl start mongod
+sudo systemctl enable mongod
+sudy systemctl status mongo
+
 ```
+
+## Error handling linux
+
+Getting full logs
+
+```
+sudo journalctl -u mongod -n 30 --no-pager -l
+sudo tail -n 30 /var/log/mongodb/mongod.log
+```
+
+Socket file failure error code 14
+```
+sudo rm /tmp/mongodb-27017.sock
+sudo chown -R mongodb:mongodb /var/lib/mongodb /var/log/mongodb
+sudo systemctl start mongod
+sudo systemctl status mongod
+```
+
+
+
 
 
 

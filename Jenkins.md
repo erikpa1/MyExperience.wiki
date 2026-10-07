@@ -1,13 +1,17 @@
-Mac OS installation
+
+# Instalation
+
+## Mac OS installation
+
+You can find tutorial on:
 
 https://www.jenkins.io/download/lts/macos/
 
-`1. brew install jenkins-lts`
-
-
-`2. brew services start jenkins-lts` //Start runs jenkins permanently
-
-`3. brew services restart jenkins-lts`
+```
+1. brew install jenkins-lts
+2. brew services start jenkins-lts # Start runs jenkins permanently
+3. brew services restart jenkins-lts
+```
 
 
 `brew services run jenkins-lts` //Should run jenkins one time

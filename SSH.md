@@ -1,6 +1,8 @@
 
 
-## SSH port forwarding
+# SSH port forwarding
+
+## Basic connection commands
 
 ```
 ssh -N -L 18789:127.0.0.1:18789 <username>@<device.ip>

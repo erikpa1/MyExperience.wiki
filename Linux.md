@@ -25,11 +25,6 @@ echo -n "My text" | base64
 
 # Networking 
 
-## SSH port forwarding
-
-```
-ssh -L 18789:127.0.0.1:18789 <username>@<device.ip>
-```
 
 ## Checking running services on port
 

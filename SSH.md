@@ -6,6 +6,7 @@
 ssh -N -L 18789:127.0.0.1:18789 <username>@<device.ip>
 
 #For custom port
+
 ssh -p <non22port> -N -L 18789:127.0.0.1:18789 <username>@<device.ip>
 
 ```

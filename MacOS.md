@@ -31,11 +31,11 @@ Reopen XCode
 
 ## Windows like keyboard layout:
 
-<img width="746" height="478" alt="image" src="https://github.com/user-attachments/assets/6f5472e0-b688-4e2b-8519-072d103ab230" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/6f5472e0-b688-4e2b-8519-072d103ab230" />
 
 MacBook keyboard like windows:
 
-<img width="1490" height="1036" alt="image" src="https://github.com/user-attachments/assets/fd92177b-b164-4b57-9015-3c1937531845" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/fd92177b-b164-4b57-9015-3c1937531845" />
 
 # Brew
 

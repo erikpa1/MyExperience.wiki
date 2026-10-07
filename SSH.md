@@ -20,3 +20,21 @@ ssh -p <non22port> -N -L 18789:127.0.0.1:18789 <username>@<device.ip>
 ### -L
 
 -L sets up local port forwarding, in the format localPort:targetHost:targetPort. So -L 27018:localhost:27017 means connections to port 27018 on your machine travel through the SSH connection and come out on the VM, going to localhost:27017. Here localhost is resolved on the VM, not on your PC, so it points to the Mongo instance running there.
+
+# Terminal file transfer
+
+TODO
+
+# ZED IDE usage
+
+In ZED you can open SSH session in the same way as you do in Visual Studio Code. For activation of command palete use Ctrl + Shift + P and enter the SSH configuration.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/2923d3a6-b80d-428d-a4f8-284c574a1aa4" />
+
+If you used already SSH connection you automatically get last folder, you asked to open.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/880a18e2-49f6-47a0-bd3b-4f3adf8904bb" />
+
+
+
+

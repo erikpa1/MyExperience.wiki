@@ -31,6 +31,8 @@ Reopen XCode
 
 ## Windows like keyboard layout:
 
+When you have windwos keyboard I think layout should look like this:
+
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/6f5472e0-b688-4e2b-8519-072d103ab230" />
 
 MacBook keyboard like windows:

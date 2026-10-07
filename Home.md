@@ -7,6 +7,7 @@ This wiki contains my experience, with software and different technologies, basi
 * [[Brew]]
 * [[Claude]]
 * [[DNS]]
+* [[SSH]]
 * [[DWG to SVG]]
 * [[Ethnical hacking (Kali linux)]]
 * [[Fischertechnik]]

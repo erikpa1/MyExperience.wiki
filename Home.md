@@ -19,7 +19,7 @@ This wiki contains my experience, with software and different technologies, basi
 * [[Linux]]
 * [[Linux ‐ Caddy Nginx]]
 * [[Linux ‐ Docker And Services]]
-* [[MacOS]]
+* [[MacOS]] - Brew
 * [[Marvelmind]]
 * [[MongoDB]]
 * [[Backup management]]

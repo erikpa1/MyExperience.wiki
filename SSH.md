@@ -84,13 +84,19 @@ You just have to write:
 ssh-keygen
 ```
 
-After systems asks you to enter folder, default is **"/home/<USER>/.ssh/id_rsa"**
+After systems asks you to enter folder, default is **"/home/[USER]/.ssh/id_rsa"**
 
 **WARNING!** - if you override existing key in that folder, you will permanently lost the access to that server. On cloud it's mostly not a big deal but in local server room, can be problem, you can lost all your data.
 
 After entering SSH key path, you will be asked for *passphrase*, passphrase is another layer of security, it's password to your key. By hitting enter twice, **you can skip adding** and you make **passwordless key**.
 
 <img width="500" alt="Tutorial RSA pubkey" src="https://github.com/user-attachments/assets/c0327658-869b-4764-8abc-3a38a9b46e73" />
+
+You can check public key with:
+
+```
+cat id_rsa.pub
+```
 
 
 # Debugging

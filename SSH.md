@@ -63,6 +63,15 @@ To not manualy type SSH IP adress and user, you can use ssh config file:
 cd ~/.ssh
 ```
 
+Demo template looks like following:
+
+```
+Host <YOUR_FRIENDLYNAME>
+  Hostname <IP_OR_URL>
+  Port 22 # default
+  User root
+```
+
 
 # Debugging
 

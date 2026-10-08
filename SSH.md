@@ -98,6 +98,21 @@ You can check public key with:
 cat id_rsa.pub
 ```
 
+## Deploying SSH key for authentification
+
+First you have create .ssh folder if you don't have a one.
+
+```
+mkdir .ssh
+cd .ssh
+nano authorized_keys
+```
+
+Than paste your public key to it. Keys are single line, they are visible as multi line in cat.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/ebcfa93e-938a-4670-8b72-3dfface5ecde" />
+
+
 
 # Debugging
 

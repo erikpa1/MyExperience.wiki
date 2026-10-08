@@ -36,5 +36,11 @@ If you used already SSH connection you automatically get last folder, you asked 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/880a18e2-49f6-47a0-bd3b-4f3adf8904bb" />
 
 
+## Utils
 
+Find ssh (mac, linux):
+
+```
+which ssh
+```
 

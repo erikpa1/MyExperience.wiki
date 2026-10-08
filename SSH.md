@@ -44,6 +44,26 @@ Find ssh (mac, linux):
 which ssh
 ```
 
+# SSH files
+
+All files lies in:
+
+```
+cd ~/.ssh
+ls
+```
+
+After LS files you can find **known_hosts**, this file contains list of fingerprints of every linux you have already connected.
+
+## Config files 
+
+To not manualy type SSH IP adress and user, you can use ssh config file:
+
+```
+cd ~/.ssh
+```
+
+
 # Debugging
 
 ## Debug authentifications to SSH

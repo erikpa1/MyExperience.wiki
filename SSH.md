@@ -44,3 +44,23 @@ Find ssh (mac, linux):
 which ssh
 ```
 
+# Debugging
+
+## Debug authentifications to SSH
+
+With tail, you are able to login attempts.
+
+```
+tail -f /var/log/auth.log
+```
+
+Example:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/a43b78e6-0930-4276-b672-4353b3983996" />
+
+
+
+
+
+
+

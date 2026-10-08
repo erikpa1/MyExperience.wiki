@@ -44,4 +44,10 @@ sudo apt install graphicsmagick-imagemagick-compat
 identify image.png
 ```
 
+# Important files 
+
+## auth.log
+
+**/var/logs/auth.log** - contains all logs from login attempts into SSH.
+
 

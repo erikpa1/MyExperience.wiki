@@ -115,7 +115,7 @@ Than paste your public key to it. Keys are single line, they are visible as mult
 ## Deploying SSH key for authentification - single command
 
 ```
-ssh-copy-i -i 
+ssh-copy-i -i ~/.ssh/id_rsa.pub [USER]@[SERVER_IP]
 ```
 **-i** stands for **input file**
 

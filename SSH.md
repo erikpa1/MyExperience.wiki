@@ -121,7 +121,19 @@ ssh-copy-i -i ~/.ssh/id_rsa.pub [USER]@[SERVER_IP]
 ```
 **-i** stands for **input file**
 
-Input file
+## Adding another type of SSH Key
+
+```
+ssh-keygen -t ed25519 -C "acme"
+```
+
+**-t** means **type**
+
+**-C** means **comment**
+
+**ed25519** - another type of crypto key, this one should be more secure than default RSA
+
+**"acme"** means nothing special it's just purpose of the certificate, for acronym check [acronyms](./Acronyms.md)
 
 # Debugging
 
@@ -142,8 +154,3 @@ Example:
 ```
 ssh -v [USER]@[YOUR_IP]
 ```
-
-
-
-
-

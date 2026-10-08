@@ -128,7 +128,11 @@ Example:
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/a43b78e6-0930-4276-b672-4353b3983996" />
 
+## Getting detailed informations about ssh connection.
 
+```
+ssh -v [USER]@[YOUR_IP]
+```
 
 
 

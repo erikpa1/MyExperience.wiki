@@ -76,6 +76,15 @@ Host <YOUR_FRIENDLYNAME>
   User root
 ```
 
+# SSH key-gen
+
+You just have to write:
+
+```
+ssh-keygen
+```
+
+After systems asks you to enter folder, default is "/home/<USER>/.ssh/id_rsa
 
 # Debugging
 

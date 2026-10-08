@@ -90,6 +90,9 @@ After systems asks you to enter folder, default is **"/home/<USER>/.ssh/id_rsa"*
 
 After entering SSH key path, you will be asked for *passphrase*, passphrase is another layer of security, it's password to your key. By hitting enter twice, **you can skip adding** and you make **passwordless key**.
 
+<img width="500" alt="Tutorial RSA pubkey" src="https://github.com/user-attachments/assets/c0327658-869b-4764-8abc-3a38a9b46e73" />
+
+
 # Debugging
 
 ## Debug authentifications to SSH

@@ -84,7 +84,9 @@ You just have to write:
 ssh-keygen
 ```
 
-After systems asks you to enter folder, default is "/home/<USER>/.ssh/id_rsa
+After systems asks you to enter folder, default is **"/home/<USER>/.ssh/id_rsa"**
+
+**WARNING!** - if you override existing key in that folder, you will permanently lost the access to that server. On cloud it's mostly not a big deal but in local server room, can be problem, you can lost all your data.
 
 # Debugging
 

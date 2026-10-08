@@ -88,6 +88,8 @@ After systems asks you to enter folder, default is **"/home/<USER>/.ssh/id_rsa"*
 
 **WARNING!** - if you override existing key in that folder, you will permanently lost the access to that server. On cloud it's mostly not a big deal but in local server room, can be problem, you can lost all your data.
 
+After entering SSH key path, you will be asked for *passphrase*, passphrase is another layer of security, it's password to your key. By hitting enter twice, **you can skip adding** and you make **passwordless key**.
+
 # Debugging
 
 ## Debug authentifications to SSH

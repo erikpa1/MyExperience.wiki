@@ -53,7 +53,11 @@ cd ~/.ssh
 ls
 ```
 
-After LS files you can find **known_hosts**, this file contains list of fingerprints of every linux you have already connected.
+After LS files you can find:
+
+- **known_hosts**, this file contains list of fingerprints of every linux you have already connected.
+- ***id_ed25519*
+- ***id_ed25519.pub* - 
 
 ## Config files 
 

@@ -135,6 +135,56 @@ ssh-keygen -t ed25519 -C "acme"
 
 **"acme"** means nothing special it's just purpose of the certificate, for acronym check [acronyms](./Acronyms.md)
 
+When ed25519 is successfully copied on server with ssh-copy-id, you can choose to log in with that certificate.
+
+```
+ssh -i <PATH_TO_FILE_ED25519> <USER>@<IP_ADDRESS> 
+```
+
+## Configuring SSH agent
+
+In Linux with UI (or graphics card) this agent should be enabled by defalt. At first let's check if it's running:
+
+```
+ps aux|grep ssh-agent
+```
+
+TODO add printscreen from my desktop on the MAC
+
+To get PID call:
+
+```
+eval "$(ssh-agent)"
+```
+
+which can output as:
+
+```
+Agent pid 26815
+```
+
+If agent is running you can add your ACME certificate to that agent which will cache your passphrase for you so you don't have to enter it every time you wan't to connect to the SSH session.
+
+```
+ssh-add ~/.ssh/<YOUR_CERT_ed25519>
+```
+
+After command enter passphrase.
+
+# SSH server configuration
+
+At first check running ssh daemon (sshd) with:
+
+```
+which sshd
+
+#or
+
+systemctl status sshd
+
+```
+
+
 # Debugging
 
 ## Debug authentifications to SSH

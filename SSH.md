@@ -195,6 +195,21 @@ With tail, you are able to login attempts.
 tail -f /var/log/auth.log
 ```
 
+This shows the systemd journal logs for the ssh service unit (the OpenSSH server, sshd). The -u flag filters logs to a specific unit, so you only see entries from that service.
+
+```
+journalctl -u ssh -f              # follow live, like tail -f
+journalctl -u ssh -n 50           # last 50 lines
+journalctl -u ssh --since today   # only today's entries
+journalctl -u ssh --since "1 hour ago"
+journalctl -u ssh -r              # newest first
+journalctl -u ssh -b              # since last boot
+journalctl -u ssh | grep Failed   # just failed logins
+```
+
+**-f** - means follow 
+
+
 Example:
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/a43b78e6-0930-4276-b672-4353b3983996" />

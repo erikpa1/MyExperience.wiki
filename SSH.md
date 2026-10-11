@@ -149,7 +149,7 @@ In Linux with UI (or graphics card) this agent should be enabled by defalt. At f
 ps aux|grep ssh-agent
 ```
 
-TODO add printscreen from my desktop on the MAC
+<img width="500" alt="GREP SSH agent" src="https://github.com/user-attachments/assets/dedf65bf-d279-4434-8f4b-ff5de70b28cc" />
 
 To get PID call:
 

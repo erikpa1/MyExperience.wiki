@@ -53,5 +53,25 @@ toto ti rozbalí novú verziu a zároveň prepíše staré zdrojové kódy. Zmen
 sudo sytemctl restart
 ```
 
+# Troubleshoting 
 
+Pre výpisi  bežiacej služby sa dajú použiť príkazy ako napríklad:
 
+```
+journalctl -u <SERVICE_NAME> -f
+journalctl -u <APPNAME> -n 200 --no-pager      # last 200 lines
+```
+
+Prípadne ja zvyknem spraviť že zastavím službu a spustím aplikáciu ako executable kým som pripojený:
+
+```
+sudo systemctl stop <SERVICE_NAME>
+
+sudo ./main
+```
+
+Keď odchytím logy, ktoré potrebujem tak cez CTRL+C vypnem bežiacu applikáciu a znova spustím service.
+
+```
+sudo systemctl start <SERVICE_NAME>
+```

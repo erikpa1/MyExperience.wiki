@@ -24,5 +24,34 @@ Aplikácia momentálne je na VM nainštalovaná na porte 8080. V službách bež
 
 # Správa servicu
 
-Aplikácia na VM musí byť nainštalovaná ako service.
+Aplikácia na VM musí byť nainštalovaná ako service, pokiaľ spustíš aplikáciu cez:
+
+```
+sudo ./main 
+```
+
+tak ju spúšťaš iba v rámci kontextu daného spojenia. Ako náhle zavrieš VS code, tak táto aplikácie skončí.
+
+Príkazy pre ovládanie služby:
+
+```
+sudo systemctl stop infinity # zastavenie službu
+sudo systemctl start infinity # spustenie služby
+sudo sytemctl restart infinity # reštartovanie,... napr. kěď meníš zdrojové kódy
+```
+
+Ak nahráš novú verziu cez drag and drop vo VS code cez príkazový riadok choď do:
+
+```
+cd infinity_hub
+sudo unzip <MENO_ZIPKA>
+```
+
+toto ti rozbalí novú verziu a zároveň prepíše staré zdrojové kódy. Zmená frontendu bude takmer hneď viditeľná, avšak backendové API volania budú stále zo starej aplikácie. Musíš reštartovať service.
+
+```
+sudo sytemctl restart
+```
+
+
 

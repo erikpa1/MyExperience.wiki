@@ -15,6 +15,13 @@ ssh -p <non22port> -N -L 18789:127.0.0.1:18789 <username>@<device.ip>
 
 ```
 
+MongoDB example:
+
+```
+ssh -N -L 27017:127.0.0.1:27017 <username>@<device.ip>
+```
+
+
 ### -N
 
 -N tells SSH not to run any remote command or open a shell. You only get the connection, which is all a tunnel needs. Without it you'd also land in a shell on the VM. The terminal just sits there while the tunnel is open; Ctrl+C closes it.

@@ -113,3 +113,19 @@ docker run -d  --name mongodb7  --restart unless-stopped  -p 127.0.0.1:27017:270
 ```
 
 
+# Usefull tools and commands
+
+## Document operations
+
+## Rename wrong attribute
+
+For renaming wrong attribute you can use:
+
+```
+db.collection.updateMany(
+  { WRONG_NAME: { $exists: true } },
+  { $rename: { "WRONG_NAME": "GOOD_NAME" } }
+)
+```
+
+

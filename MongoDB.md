@@ -123,7 +123,7 @@ For renaming wrong attribute you can use:
 
 ```
 db.collection.updateMany(
-  { WRONG_NAME: { $exists: true } },
+  {"WRONG_NAME": { $exists: true } },
   { $rename: { "WRONG_NAME": "GOOD_NAME" } }
 )
 ```

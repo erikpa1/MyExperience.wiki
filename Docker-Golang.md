@@ -20,6 +20,11 @@ Copy . .
 EXPOSE 8080
 
 CMD ["go", "run", "main.go"]
+
+# Or you can do
+
+CMD sh -c "go run main.go" # This is wrapped in shell!
+
 ```
 
 To test build docker **image** use:
@@ -126,7 +131,7 @@ docker run -d -p 80:8080 --name <RUNNING_INSTANCE_NAME> --env-file .env <IMAGE_N
 
 # Advanced methods
 
-# Docker compose file
+## Docker compose file
 
 Docker compose serves to run multiple docker files.
 
@@ -151,4 +156,17 @@ After you have finished your docker compose file you can:
 
 ```
 docker compose up -d
+```
+
+## Distro less golang
+
+```docker
+FROM golang:1.23 AS build
+WORKDIR /src
+COPY . .
+RUN CGO_ENABLED=0 go build -o /app .
+
+FROM gcr.io/distroless/static
+COPY --from=build /app /app
+CMD ["/app"]
 ```

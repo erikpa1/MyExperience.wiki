@@ -71,6 +71,16 @@ sudo systemctl enable --now <SERVICE_NAME>
 
 ## Usefull commands
 
+### Linking service file:
+
+In the case 1 VM : 1 application it's maybe more useful to use:
+
+```bash
+sudo systemctl link /home/[USER]/[APP]/[APP].service
+```
+
+This scenario is nice, you don't have to remember tho ugly path to service file in system.
+
 ### Status and restart
 ```
 systemctl status <SERVICE_NAME>
@@ -130,7 +140,3 @@ sudo setcap 'cap_net_bind_service=+ep' /path/to/your-binary
 3. Unzip permission
 
 When you copy executable with ssh you have to add it separate permissions. But when unziping executable executable receives permissions of user.
-
-
-
-

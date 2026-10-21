@@ -158,6 +158,10 @@ After you have finished your docker compose file you can:
 docker compose up -d
 ```
 
+**-d** stands for detached mode. It starts the containers in the background and returns control of your terminal immediately, instead of streaming all container logs to your console.
+
+**--no-cache** disables built cache of containers and download everything again
+
 ## Distro less golang
 
 ```docker

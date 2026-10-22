@@ -1,4 +1,11 @@
 
+# References
+
+**freeCodeCamp.org** - 
+Master Full-Stack Docker & CI/CD – Build a Production-Ready Pipeline
+
+https://www.youtube.com/watch?v=lEcULR30-GM&list=PPSV
+
 # Golang docker file
 
 ## Basic configuration

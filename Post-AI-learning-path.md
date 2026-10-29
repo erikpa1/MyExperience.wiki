@@ -5,3 +5,4 @@
 - VM administration
 - VM security
 - Sentinel, Sentry configuration
+- Grafana, OpenTelemetry...

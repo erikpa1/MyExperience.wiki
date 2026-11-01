@@ -23,6 +23,20 @@ wg pubKey < private # prints public key
 
 wg pubkey < private > public
 
+# Continue network configuration:
+
+ip link add wg0 type wireguard
+ip addr add 10.0.0.1/24 dev wg0
+wg set wg0 private-key ./private
+ip link set wg0 up
+
+```
+
+## Client installation
+
+On client side call commands:
+
+```bash
 
 ```
 

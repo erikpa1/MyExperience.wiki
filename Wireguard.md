@@ -1,5 +1,9 @@
 # Ubuntu
 
+Tutorial from:
+
+https://www.wireguard.com/quickstart/
+
 To install Wireguard you have to split between server and clients.
 
 ## Server installation 
@@ -37,7 +41,10 @@ ip link set wg0 up
 On client side call commands:
 
 ```bash
-
+ip link add wg0 type wireguard
+ip addr add 10.0.0.2/24 dev wg0 
+wg set set wg0 up 
+ip addr
 ```
 
 

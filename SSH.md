@@ -227,3 +227,15 @@ Example:
 ```
 ssh -v [USER]@[YOUR_IP]
 ```
+
+## Config file for adding configuration
+
+```
+Host <SERVER_NAME>
+    HostName <SERVER_IP>
+    User azureuser
+    IdentityFile ~/.ssh/<CERT_PATH>.pem
+    IdentitiesOnly yes
+    AddKeysToAgent yes
+    UseKeychain yes
+```

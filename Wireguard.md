@@ -35,7 +35,7 @@ wg set wg0 private-key ./private
 ip link set wg0 up
 ```
 
--dev means **debice** it doesn't mean developer
+-dev means **device** it doesn't mean developer
 
 
 

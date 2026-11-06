@@ -18,7 +18,7 @@ sudo netplan apply
 
 5. For RTLS tracking create restriction groups
 
-<img height="824" alt="image" src="https://github.com/user-attachments/assets/786c8e3c-174c-44ea-860c-cfee61486e78" />
+<img widht="700" alt="image" src="https://github.com/user-attachments/assets/786c8e3c-174c-44ea-860c-cfee61486e78" />
 
 # Problems
 

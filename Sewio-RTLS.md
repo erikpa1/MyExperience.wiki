@@ -22,10 +22,9 @@ sudo netplan apply
 
 # Problems
 
-### Mixed synchronization
+## Mixed synchronization
 
-<img width="1182" alt="image" src="https://github.com/user-attachments/assets/a1430823-1666-4bce-aa36-56bd04347ddb" />
-
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/b9f9ca10-3e5a-47e1-a631-b4da8f68ea94" />
 
 
 

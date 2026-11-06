@@ -24,7 +24,7 @@ sudo netplan apply
 
 ### Mixed synchronization
 
-<img width="1182" height="449" alt="image" src="https://github.com/user-attachments/assets/a1430823-1666-4bce-aa36-56bd04347ddb" />
+<img width="1182" alt="image" src="https://github.com/user-attachments/assets/a1430823-1666-4bce-aa36-56bd04347ddb" />
 
 
 

@@ -73,6 +73,62 @@ Set-DnsClientServerAddress `
     -ServerAddresses "192.168.1.10"
 ```
 
+## Install on client server
+
+For client you have to do multiple steps to impelment
+
+### Networking
+
+For another Windows Server or Windows PC to join your sandbox.local domain, the most important requirement is DNS: the client must use your Domain Controller's IP address as its DNS server. Do **not use** 8.8.8.8 as the client's primary DNS!
+
+Probably you will have to add sandbox.local to hosts file and make yoursel DNS server!
+
+
+```powershell
+Set-DnsClientServerAddress `
+    -InterfaceAlias "Ethernet" `
+    -ServerAddresses "192.168.1.10"
+
+# Verify it
+Get-DnsClientServerAddress -InterfaceAlias "Ethernet"
+
+# Check if DNS can be resolved
+Resolve-DnsName sandbox.local
+nslookup sandbox.local
+```
+
+### Join the domain
+
+```powershell
+$Credential = Get-Credential "SANDBOX\Administrator"
+
+Add-Computer `
+    -DomainName "sandbox.local" `
+    -Credential $Credential `
+    -Restart
+```
+
+Restart the VM and sign in under domain account. You can check with commands
+
+```powershell
+whoami
+```
+
+Or another way
+
+```powershell
+(Get-CimInstance Win32_ComputerSystem) |
+    Select-Object Name, Domain, PartOfDomain
+```
+
+Ouptut should be something like this:
+
+```sandbox
+Name        Domain          PartOfDomain
+----        ------          ------------
+MIMSERVER   sandbox.local   True
+```
+
 
 # MIM roles
 

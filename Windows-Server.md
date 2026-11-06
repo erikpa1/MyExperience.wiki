@@ -83,6 +83,10 @@ For another Windows Server or Windows PC to join your sandbox.local domain, the 
 
 Probably you will have to add sandbox.local to hosts file and make yoursel DNS server!
 
+```powershell
+
+```
+
 
 ```powershell
 Set-DnsClientServerAddress `

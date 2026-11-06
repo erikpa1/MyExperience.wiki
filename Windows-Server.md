@@ -81,9 +81,17 @@ For client you have to do multiple steps to impelment
 
 For another Windows Server or Windows PC to join your sandbox.local domain, the most important requirement is DNS: the client must use your Domain Controller's IP address as its DNS server. Do **not use** 8.8.8.8 as the client's primary DNS!
 
-Probably you will have to add sandbox.local to hosts file and make yoursel DNS server!
+Probably you will have to add sandbox.local to hosts file and make yourself DNS server!
 
 ```powershell
+# Open
+C:\Windows\System32\drivers\etc\hosts
+
+ipconfig /flushdns
+```
+
+# Restart DNS
+ipconfig /flushdns
 
 ```
 

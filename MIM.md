@@ -1,4 +1,7 @@
+# Resources
+Thanks to guys in:
 
+https://www.youtube.com/watch?v=FYd0dMOKx3U&t=177s
 
 # Basic vocabulary
 
@@ -62,5 +65,9 @@ Enable Password Synchronization allows MIM Synchronization Service to participat
 Operations contain history of synchronizations which happened in the system.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/ad333f23-a792-46c7-97b1-409bac0ce70a" />
+
+## Management agents
+
+They are a little agnets that connects data sources with identity manager so 
 
 

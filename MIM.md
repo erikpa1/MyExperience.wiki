@@ -6,6 +6,35 @@ Provisioning = decide/create the outbound connector object
 
 Export = actually send the change to the connected system
 
+## What is the MIM Metaverse ?
+
+Think of the Metaverse (MV) as MIM Synchronization Service's **central identity database/model**.
+
+You may have several connected systems:
+- Active Directory
+- HR database
+- SQL database
+- LDAP
+- SAP
+- CSV/file
+- another directory
+
+MIM doesn't normally synchronize an object directly from one system to another. Instead, the conceptual flow is:
+
+```
+HR -> Connector Space -> METAVERSE -> Connector Space -> Active Directory
+```
+
+The Metaverse contains MIM's unified representation of the identity.
+
+### Connector Space vs Metaverse
+
+This distinction is critical. Suppose you have an HR SQL database and Active Directory. MIM maintains a Connector Space (CS) for each Management Agent:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/d10edced-e690-4161-9c50-651747bb5c3b" />
+
+The Connector Space represents objects as MIM sees them in a particular connected system.
+
 # First run configuration
 
 Go for Tools/Options

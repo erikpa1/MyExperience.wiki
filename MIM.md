@@ -54,3 +54,13 @@ Configure:
 ## Enable Password Synchronization
 
 Enable Password Synchronization allows MIM Synchronization Service to participate in synchronizing password changes between connected systems, when appropriately configured and supported.
+
+# MIM explanation
+
+## Operations
+
+Operations contain history of synchronizations which happened in the system.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/ad333f23-a792-46c7-97b1-409bac0ce70a" />
+
+

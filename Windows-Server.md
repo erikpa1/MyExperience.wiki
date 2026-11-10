@@ -151,7 +151,9 @@ For domain networks it's good practice to have DHCP disabled on the router and c
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/16b17fda-f2bd-4800-abce-0d4625ebd8e3" />
 
+## WINS Server
 
+A WINS server stands for Windows Internet Name Service. It is an older Microsoft networking service that translates NetBIOS computer names → IP addresses.
 
 
 

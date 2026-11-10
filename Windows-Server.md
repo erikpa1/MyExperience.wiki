@@ -141,6 +141,17 @@ Name        Domain          PartOfDomain
 MIMSERVER   sandbox.local   True
 ```
 
+# DHCP
+
+Resources:
+- https://www.youtube.com/watch?v=LmdIpjsfN3E&list=PLYogJ_kxL1wTesq-vNxEc8tjDOHvszeWf&index=16&pp=iAQB
+- https://www.youtube.com/watch?v=M1Eybo_IUnA&list=PLYogJ_kxL1wTesq-vNxEc8tjDOHvszeWf&index=17
+
+For domain networks it's good practice to have DHCP disabled on the router and companies have DHCP server installed on their Windows servers. Via server roles (simmilar step as creating domain server).
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/16b17fda-f2bd-4800-abce-0d4625ebd8e3" />
+
+
 
 
 

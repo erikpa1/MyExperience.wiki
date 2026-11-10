@@ -141,7 +141,9 @@ Name        Domain          PartOfDomain
 MIMSERVER   sandbox.local   True
 ```
 
-# DHCP
+# DHCP 
+
+(Dynamic Host Configuration Protocol)
 
 Resources:
 - https://www.youtube.com/watch?v=LmdIpjsfN3E&list=PLYogJ_kxL1wTesq-vNxEc8tjDOHvszeWf&index=16&pp=iAQB

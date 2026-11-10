@@ -157,5 +157,19 @@ For domain networks it's good practice to have DHCP disabled on the router and c
 
 A WINS server stands for Windows Internet Name Service. It is an older Microsoft networking service that translates NetBIOS computer names → IP addresses.
 
+## DORA
+
+**D**iscover, **O**ffer, **R**equest, **A**cknowledgment
+
+- client sends DHCP discover to entire network
+
+## When use static IP
+
+- DNS servers
+- Domain Controllers
+- Printers / Scanners
+- Any server providing a service
+
+There is also advantage in using static IP in the case that DHCP server is down, so PC don't lose network connectivity.
 
 

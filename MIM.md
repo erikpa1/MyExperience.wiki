@@ -68,6 +68,16 @@ Operations contain history of synchronizations which happened in the system.
 
 ## Management agents
 
-They are a little agnets that connects data sources with identity manager so 
+They are a little agnets that connects data sources with identity manager. It takes data and sends data to data sources when data is modified in the data source like active directory. It will pull it into identity manager and when something changes what needs to go to active directory it`ll send it over to it.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/131d4df5-e210-4fe5-b7ee-77f393114725" />
+
+
+Process of moving data is caled **synchronization**.
+
+There are 2 types of management agetns:
+- call based - they use API function to import and export data
+- file based - uses text file to move data
+
 
 

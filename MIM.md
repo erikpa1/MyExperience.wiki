@@ -402,7 +402,7 @@ Operations contain history of synchronizations which happened in the system.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/ad333f23-a792-46c7-97b1-409bac0ce70a" />
 
-## Management agents
+## Creation of management agent
 
 They are a little agnets that connects data sources with identity manager. It takes data and sends data to data sources when data is modified in the data source like active directory. It will pull it into identity manager and when something changes what needs to go to active directory it`ll send it over to it.
 
@@ -415,7 +415,7 @@ There are 2 types of management agetns:
 - call based - they use API function to import and export data
 - file based - uses text file to move data
 
-# Management agent
+# First synchronization example
 
 From tutorial:
 - https://www.youtube.com/watch?v=FYd0dMOKx3U
@@ -423,6 +423,44 @@ From tutorial:
 ## Agent creation
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/e2ec273e-82c7-47cd-a831-5ab9188a1790" />
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/326b9d33-dc76-4cde-ab76-ed677e832d47" />
+
+For selecting only specific container of influence:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/79d30953-28f4-4aa8-a96a-2108de821b4d" />
+
+Select which object types you want to synchronize:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/3989b82b-1f64-4f8b-a75a-5b913f742911" />
+
+Than you select what attributes you want to sync:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/77e60693-eba1-43fc-ba8b-17c334052147" />
+
+In deprovisioning you can't check "stage a delete" because it will delete in AD.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/5b628a33-7da5-4834-b176-1c7ad32109e0" />
+
+
+## Creation of MIM Service
+
+(When claude installed it for myself automatically I did nothing.
+
+<img width="903" height="222" alt="image" src="https://github.com/user-attachments/assets/d909ee6a-77b2-48f8-abf9-ba6e30ff35df" />
+
+For manual install select **FIM service management agent**
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/6b3d02df-fa32-4eb7-adbe-87e8a58b7945" />
+
+Enter the credentials.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/79cd2f8a-e1e9-4b5d-812b-eb8620f388ce" />
+
+If you have problem with connection of database, test:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/bb6849da-50d7-457c-bdd5-a32bed3f2504" />
+
 
 
 # Tools and utilities

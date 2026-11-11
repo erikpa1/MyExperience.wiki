@@ -378,3 +378,10 @@ There are 2 types of management agetns:
 
 When deleting users there can be orphans visible. You can delete them by enabling in DC "View\Advanced Features" and than right clicking on properties.
 
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/c9b468ac-1c92-4c21-8e94-0259ba78794a" />
+
+You will find something like "S-I-24141..."
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/76947f08-0779-45f4-96f7-426a26b1cb18" />
+
+

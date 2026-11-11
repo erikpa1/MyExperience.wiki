@@ -287,6 +287,14 @@ Add-LocalGroupMember `
     -Member "SANDBOX\_MIMAdmin"
 ```
 
+# Domain controller (DC) configuration
+
+1. Enable Advanced Features
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/64e278b3-6864-4406-81f0-22768e4f1de8" />
+
+2.  
+
 # Basic vocabulary
 
 Provisioning = decide/create the outbound connector object
@@ -364,4 +372,9 @@ There are 2 types of management agetns:
 - file based - uses text file to move data
 
 
+# Tools and utilities
+
+## Clear orphans
+
+When deleting users there can be orphans visible. You can delete them by enabling in DC "View\Advanced Features" and than right clicking on properties.
 

@@ -293,7 +293,16 @@ Add-LocalGroupMember `
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/64e278b3-6864-4406-81f0-22768e4f1de8" />
 
-2.  
+2. In your domain via properties find security and add your account "_MIMMA"
+
+To add new user follow image below:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/0fffbd24-726d-4af6-aa1e-dd8f2debb266" />
+
+Give user rights to "Replicating Directory Changes"
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/a4a928d8-e292-442f-96fe-1591b78198a7" />
+
 
 # Basic vocabulary
 
@@ -381,6 +390,9 @@ When deleting users there can be orphans visible. You can delete them by enablin
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/c9b468ac-1c92-4c21-8e94-0259ba78794a" />
 
 You will find something like "S-I-24141..."
+
+<img width="460" alt="image" src="https://github.com/user-attachments/assets/cb3eab8b-5d27-4977-96b3-c2e985b8da77" />
+
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/76947f08-0779-45f4-96f7-426a26b1cb18" />
 

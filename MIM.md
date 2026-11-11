@@ -307,6 +307,22 @@ It's important to press **Apply**
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/f9edd031-75d2-4220-bfe9-474556223613" />
 
+3. Delegation of roles
+
+To be hones, I have no idea where to click in the hierarchy. In tutorial of Trey Greenwell, he clicked on "Main office" which he has as his own "Organizational Unit", but it's probably something of his own creation...
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/f475ac8e-b060-4a49-ade6-b7b7826bbe24" />
+
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/d4b94c75-49f1-439c-8a2c-ffcd4128e4dd" />
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/b81c54b7-78a2-41a8-985e-21bd7b0fbfb9" />
+
+Trey selected following:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/c3b78c42-cb3e-44e9-a1e4-cb19da0f680f" />
+
+
 
 # Basic vocabulary
 

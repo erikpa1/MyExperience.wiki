@@ -415,6 +415,15 @@ There are 2 types of management agetns:
 - call based - they use API function to import and export data
 - file based - uses text file to move data
 
+# Management agent
+
+From tutorial:
+- https://www.youtube.com/watch?v=FYd0dMOKx3U
+
+## Agent creation
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/e2ec273e-82c7-47cd-a831-5ab9188a1790" />
+
 
 # Tools and utilities
 

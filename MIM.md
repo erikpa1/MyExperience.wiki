@@ -303,6 +303,10 @@ Give user rights to "Replicating Directory Changes"
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/a4a928d8-e292-442f-96fe-1591b78198a7" />
 
+It's important to press **Apply**
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/f9edd031-75d2-4220-bfe9-474556223613" />
+
 
 # Basic vocabulary
 

@@ -343,6 +343,21 @@ This distinction is critical. Suppose you have an HR SQL database and Active Dir
 
 The Connector Space represents objects as MIM sees them in a particular connected system.
 
+## Security and Distribution Group
+
+In Active Directory, both **Security Groups** and **Distribution Groups** can contain users, but they are intended for different purposes.
+
+| | Security Group | Distribution Group |
+|---|---|---|
+| **Main purpose** | **Permissions / access control** | **Email distribution** |
+| **Can assign folder permissions?** | ✅ Yes | ❌ No |
+| **Can assign SharePoint permissions?** | ✅ Yes | ❌ No |
+| **Can assign SQL/application permissions?** | ✅ Yes | ❌ No |
+| **Can be email-enabled?** | ✅ Yes | ✅ Yes |
+| **Used by Exchange/Outlook mailing lists?** | ✅ If mail-enabled | ✅ Yes |
+| **Has a security SID?** | ✅ Yes | ❌ Not usable for permissions |
+
+
 # First run configuration
 
 Go for Tools/Options
@@ -395,9 +410,9 @@ When deleting users there can be orphans visible. You can delete them by enablin
 
 You will find something like "S-I-24141..."
 
-<img width="460" alt="image" src="https://github.com/user-attachments/assets/cb3eab8b-5d27-4977-96b3-c2e985b8da77" />
-
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/cb3eab8b-5d27-4977-96b3-c2e985b8da77" />
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/76947f08-0779-45f4-96f7-426a26b1cb18" />
+
 
 

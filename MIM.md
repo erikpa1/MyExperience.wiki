@@ -10,7 +10,8 @@ https://www.youtube.com/watch?v=FYd0dMOKx3U&t=177s
 
 For mim roles you can install following roles to have them preinstalled with powershell in following file:
 
-[MIM Users installation](MIM/MIMAccountsCreate.md)
+[MIM Users installation](./MIM/MIMAccountsCreate.md)
+
 [Install2](https://github.com/erikpa1/MyExperience/wiki/MIMAccountsCreate)
 
 Verify the result of users creation:

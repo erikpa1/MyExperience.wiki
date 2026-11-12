@@ -340,7 +340,6 @@ Stands for **Microsoft Identity Management Workflow Activity Library**
 
 It's extension library like for example for UUID4 generation of unique objects.
 
-
 # Tools and utilities
 
 ## Clear orphans

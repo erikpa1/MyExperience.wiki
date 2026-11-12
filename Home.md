@@ -8,6 +8,7 @@ This wiki contains my experience, with software and different technologies, basi
 * [[Windows]] - Basic user guides
 * [[Windows-Server]] - management of widnows server like Domain, DNS, DHCP
 * [[MIM]] - Microsoft Identity Management
+* [[MIM-Demos]] - Demos example for working with MIM.
 * [[ActiveDirectory]] - Management of active directory server
 
 ## Linux administration

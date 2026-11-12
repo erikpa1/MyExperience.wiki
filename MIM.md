@@ -1,10 +1,37 @@
+
+# TODO Tasks
+
+* test synchronization from AD to metaverse
+* test synchronization to another SQL database.
+* test mapping of attributes
+
 # Resources
 Thanks to guys in:
 
 https://www.youtube.com/watch?v=FYd0dMOKx3U&t=177s
 
-# Domain controller configuration
 
+# Installation
+
+Personally I installed MIM and all requirements via Claude Code. with prompt. As I developed my own MIM portal I didn't need Sharepoint. But it installed on Windows Server 2022 very well. (Claude fixed everything it needed)
+
+```claude
+Instal MIM and MIM synchronization service on this VM. Do everything necessary, your accounts to use are:
+_MIMMA
+_MIMSyncService
+
+their password is [ENTER_YOUR_PASSWORD_HERE]
+```
+
+For powershell you will have to enable execution policy:
+
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine
+Get-ExecutionPolicy -List
+```
+
+
+# Domain controller configuration
 
 # MIM roles
 
@@ -122,6 +149,36 @@ This distinction is critical. Suppose you have an HR SQL database and Active Dir
 
 The Connector Space represents objects as MIM sees them in a particular connected system.
 
+## Synchronization statics
+
+### Projections
+
+Projection is a creation inside of the metaverse.
+
+<img width="500" alt="image" src="MIM/Projection.png" />
+
+### Filtered Disconnectors
+
+Disconnectors is list of objects which are ignored (for example you want to ignore Administrator account)
+
+You can add them with following:
+
+<img width="500" alt="image" src="MIM/Disconnectors1.png" />
+
+After id add new and you will have to add UID of the user as exclusion.
+
+<img width="500" alt="image" src="MIM/Disconnectors2.png" />
+
+<img width="500" alt="image" src="MIM/Disconnectors.png" />
+
+User UID was found in full import alternative. For yet I wasn't trying to figure out where I will find it without this one in the statistics.
+
+<img width="500" alt="image" src="MIM/Disconnectors3.png" />
+
+## Connectors with Flow Updates
+
+In Microsoft Identity Manager (MIM) Synchronization Service, Connectors with Flow Updates refers to connector-space objects whose attribute values were changed by synchronization and now have pending updates that need to be exported to a connected system.
+
 ## Security and Distribution Group
 
 In Active Directory, both **Security Groups** and **Distribution Groups** can contain users, but they are intended for different purposes.
@@ -205,7 +262,6 @@ In deprovisioning you can't check "stage a delete" because it will delete in AD.
 
 <img width="500" alt="image" src="assets/mim-19.png" />
 
-
 ## Creation of MIM Service
 
 (When claude installed it for myself automatically I did nothing.
@@ -224,6 +280,65 @@ If you have problem with connection of database, test:
 
 <img width="500" alt="image" src="assets/mim-23.png" />
 
+## Run profiles
+
+Run profiles are steps which are run. You can have 2 profiles to do import and export. It tells what operation Management agent should accomplish.
+
+<img width="500" alt="image" src="assets/mim-27.png" />
+
+You can than choose step type.
+
+<img width="500" alt="image" src="assets/mim-28.png" />
+
+## Metaverse designer
+
+In column import you can see how many import flows attributes have.
+
+<img width="500" alt="image" src="MIM/MataverseDesigner1.png" />
+
+### Attribute Flow Precedence
+
+If multiple connected data sources can supply a value for the same Metaverse attribute, which source wins?
+
+<img width="500" alt="image" src="MIM/Precedence.png" />
+
+In the case of Full synchronization is going to look for precedence.
+
+# Synchronization rules
+
+Known as declarative provisioning. Types of provisioning:
+
+- code based
+- declarative
+- non-declarative
+
+Rules says what objects are synchronized and what attributes of those objects are synchronized to and from Identity Manager.
+
+<img width="500" alt="image" src="MIM/MIMPortal/PortalSynchronizationRules.png" />
+
+## Metaverse Search
+
+Here you can search users based on database and rules you want.
+
+<img width="500" alt="image" src="MIM/MetaSearch1.png" />
+
+### Preview generation
+
+In connectors you can check how import will look like, and what's new.
+
+<img width="500" alt="image" src="MIM/MetaSearch2.png" />
+
+After generate preview, you can see how import looks like and if the values are non changed.
+
+<img width="500" alt="image" src="MIM/MetaSearch3.png" />
+
+TODO!! - i changed my name in AD and it's not in full synchronization. I need to check and consult that.
+
+# MIMWAL
+
+Stands for **Microsoft Identity Management Workflow Activity Library**
+
+It's extension library like for example for UUID4 generation of unique objects.
 
 
 # Tools and utilities

@@ -2,43 +2,65 @@
 
 This wiki contains my experience, with software and different technologies, basically step by step guides, with problems appeared in my life.
 
-## Pages
-* [[Azure DevOps]] - Configuration of Azure DevOps paltform
-* [[Brew]]
-* [[Claude]]
-* [[DNS]]
+
+## Microsoft administration
+
+* [[Windows]] - Basic user guides
+* [[Windows-Server]] - management of widnows server like Domain, DNS, DHCP
+* [[MIM]] - Microsoft Identity Management
+* [[ActiveDirectory]] - Management of active directory server
+
+## Linux administration
+
 * [[SSH]]
-* [[DWG to SVG]]
-* [[Ethnical hacking (Kali linux)]]
-* [[Fischertechnik]]
-* [[GCC]]
-* [[Git]]
-* [[Golang]]
-* [[ISO standards and behaviours]]
-* [[Jenkins]]
-* [[Kubernetess]]
 * [[Linux]]
 * [[Linux--Networking]]
 * [[Linux ‐ Caddy Nginx]]
 * [[Linux ‐ Docker And Services]]
-* [[MacOS]] - Brew
+* [[Ethnical hacking (Kali linux)]]
+
+## AI and LLMS
+
+* [[Claude]]
+* [[Vision Language Models]]
+* [[Prompt Engineering]]
+* [[N8N]]
+* [[Pytorch]]
+
+## Hardware
+
+* [[Nvidia Jetson Orin]]
+* [[Raspberry PI 5]]
+* [[Fischertechnik]]
 * [[Marvelmind]]
+
+## Devops
+
+* [[Azure DevOps]] - Configuration of Azure DevOps paltform
+* [[Git]]
+
+## Other
+
+* [[Brew]]
+* [[DNS]]
+* [[DWG to SVG]]
+
+* [[GCC]]
+* [[Golang]]
+* [[ISO standards and behaviours]]
+* [[Jenkins]]
+* [[Kubernetess]]
+* [[MacOS]] - Brew
+
 * [[MongoDB]]
 * [[Backup management]]
 * [[Mongo store]]
 * [[Mongo dump]]
 * [[Authorization]]
 * [[MS SQL (SQL Server)]]
-* [[N8N]]
 * [[Nmap]]
 * [[NPM]]
 * [[NSSM]]
-* [[Nvidia Jetson Orin]]
-* [[Prompt Engineering]]
-* [[Pytorch]]
-* [[Raspberry PI 5]]
 * [[SAP Fiori]]
 * [[Sewio RTLS]]
 * [[Vim]]
-* [[Vision Language Models]]
-* [[Windows]]

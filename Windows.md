@@ -8,7 +8,7 @@ Source: https://learn.microsoft.com/en-us/answers/questions/2287432/(article)-re
 
 2. Reset explorer
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/b9c6345b-e4b1-4db3-93f7-f90748175a5e" />
+<img width="600" alt="image" src="assets/windows-01.png" />
 
 3. Golang defender exclusion:
 
@@ -33,14 +33,14 @@ DCSettingIndex 0
 
 For creation of folder rename the folder to **GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}**
 
-<img width="200" alt="image" src="https://github.com/user-attachments/assets/c45d5886-8917-47b2-94de-a85fc16595ed" />
+<img width="200" alt="image" src="assets/windows-02.png" />
 
 # Stop all non microsoft services
 
 Win + R
 msconfig
 
-<img width="580" height="392" alt="image" src="https://github.com/user-attachments/assets/4ef96945-a700-4bc5-aeba-ef54a03521ff" />
+<img width="580" height="392" alt="image" src="assets/windows-03.png" />
 
 # Windows animations performance
 
@@ -48,9 +48,9 @@ Win + R
 
 sysdm.cpl
 
-<img width="470" height="514" alt="image" src="https://github.com/user-attachments/assets/f62a0f06-b930-4c0f-8dc9-309cee3c99fc" />
+<img width="470" height="514" alt="image" src="assets/windows-04.png" />
 
-<img width="467" height="619" alt="image" src="https://github.com/user-attachments/assets/7db54fc0-75b9-40af-8b4d-3b009becb898" />
+<img width="467" height="619" alt="image" src="assets/windows-05.png" />
 
 
 

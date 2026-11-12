@@ -33,5 +33,5 @@ https://www.youtube.com/watch?v=GIZzRGYpCbM
 ```
 
 *Repair path have to be /home/node/.n8n
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/16704976-f781-4ac3-acde-fc5de93f088c" />
+<img width="400" alt="image" src="assets/n8n-01.png" />
 

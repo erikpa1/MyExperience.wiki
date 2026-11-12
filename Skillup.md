@@ -2,11 +2,11 @@
 
 Cez VS code vľavo sa treba pripojiť na SSH hosta.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/bdf8e3be-0902-4abe-990f-974cfdb4de9a" />
+<img width="500" alt="image" src="assets/skillup-01.png" />
 
 V prípade, že v zozname nieje je tvoj server pridaj si ho:
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/0fea2b5e-0cc6-4e85-8a43-4fd5d75b9707" />
+<img width="500" alt="image" src="assets/skillup-02.png" />
 
 Údaje sa zadávaju príkazom
 
@@ -18,7 +18,7 @@ ssh admin@192.168.1.5
 ```
 
 Viď:
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/691b7cc9-8f68-4e41-9f24-82191ea5c1ac" />
+<img width="500" alt="image" src="assets/skillup-03.png" />
 
 Aplikácia momentálne je na VM nainštalovaná na porte 8080. V službách beží tzv. Nginx ktorý zabezpečuje SSL certifikát cez let's encrypt. A automaticky čo príde na port 443 (t.j. https://www.tvojastranka.sk) prehandluje na 8080.
 

@@ -38,11 +38,11 @@ TODO
 
 In ZED you can open SSH session in the same way as you do in Visual Studio Code. For activation of command palete use Ctrl + Shift + P and enter the SSH configuration.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/2923d3a6-b80d-428d-a4f8-284c574a1aa4" />
+<img width="500" alt="image" src="assets/ssh-01.png" />
 
 If you used already SSH connection you automatically get last folder, you asked to open.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/880a18e2-49f6-47a0-bd3b-4f3adf8904bb" />
+<img width="500" alt="image" src="assets/ssh-02.png" />
 
 
 ## Utils
@@ -99,7 +99,7 @@ After systems asks you to enter folder, default is **"/home/[USER]/.ssh/id_rsa"*
 
 After entering SSH key path, you will be asked for *passphrase*, passphrase is another layer of security, it's password to your key. By hitting enter twice, **you can skip adding** and you make **passwordless key**.
 
-<img width="500" alt="Tutorial RSA pubkey" src="https://github.com/user-attachments/assets/c0327658-869b-4764-8abc-3a38a9b46e73" />
+<img width="500" alt="Tutorial RSA pubkey" src="assets/ssh-03.png" />
 
 You can check public key with:
 
@@ -119,7 +119,7 @@ nano authorized_keys
 
 Than paste your public key to it. Keys are single line, they are visible as multi line in cat.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/ebcfa93e-938a-4670-8b72-3dfface5ecde" />
+<img width="500" alt="image" src="assets/ssh-04.png" />
 
 ## Deploying SSH key for authentification - single command
 
@@ -156,7 +156,7 @@ In Linux with UI (or graphics card) this agent should be enabled by defalt. At f
 ps aux|grep ssh-agent
 ```
 
-<img width="500" alt="GREP SSH agent" src="https://github.com/user-attachments/assets/dedf65bf-d279-4434-8f4b-ff5de70b28cc" />
+<img width="500" alt="GREP SSH agent" src="assets/ssh-05.png" />
 
 To get PID call:
 
@@ -220,7 +220,7 @@ journalctl -u ssh | grep Failed   # just failed logins
 
 Example:
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/a43b78e6-0930-4276-b672-4353b3983996" />
+<img width="500" alt="image" src="assets/ssh-06.png" />
 
 ## Getting detailed informations about ssh connection.
 

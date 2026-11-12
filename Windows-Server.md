@@ -7,7 +7,7 @@ To domain server you can use UI or powershell.
 
 Via UI use "Add Roles and Features" 
 
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/4c96436c-a98a-4a89-9c9f-837d21b39063" />
+<img width="700" alt="image" src="assets/windows-server-01.png" />
 
 For powershell this is script which should work:
 
@@ -151,7 +151,7 @@ Resources:
 
 For domain networks it's good practice to have DHCP disabled on the router and companies have DHCP server installed on their Windows servers. Via server roles (simmilar step as creating domain server). This server has to be turned ON nonstop - without every device on the network will have problems to obtain and get an IP address.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/16b17fda-f2bd-4800-abce-0d4625ebd8e3" />
+<img width="500" alt="image" src="assets/windows-server-02.png" />
 
 ## WINS Server
 

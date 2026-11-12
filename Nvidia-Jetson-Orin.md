@@ -1,6 +1,6 @@
 
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/aa4f24b6-f71d-4007-a625-da73b52f3fbb" />
+<img width="500" alt="image" src="assets/nvidia-jetson-orin-01.png" />
 
 
 
@@ -12,7 +12,7 @@ Nvidia .zip SD image link
 
 https://developer.nvidia.com/embedded/jetpack-sdk-622
 
-<img width="684" height="474" alt="image" src="https://github.com/user-attachments/assets/528ce82a-a478-4c8c-acf1-26128b34f0a9" />
+<img width="684" height="474" alt="image" src="assets/nvidia-jetson-orin-02.png" />
 
 1. Balena etcher for flashing
 
@@ -52,7 +52,7 @@ Use OpenShell:
 openshell term
 ```
 
-<img width="693" height="536" alt="image" src="https://github.com/user-attachments/assets/888b3a3f-88bb-4a0f-b4ad-ac0209911dd0" />
+<img width="693" height="536" alt="image" src="assets/nvidia-jetson-orin-03.png" />
 
 
 

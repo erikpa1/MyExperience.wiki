@@ -18,13 +18,13 @@ sudo netplan apply
 
 5. For RTLS tracking create restriction groups
 
-<img widht="400" alt="image" src="https://github.com/user-attachments/assets/786c8e3c-174c-44ea-860c-cfee61486e78" />
+<img widht="400" alt="image" src="assets/sewio-rtls-01.png" />
 
 # Problems
 
 ## Mixed synchronization
 
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/b9f9ca10-3e5a-47e1-a631-b4da8f68ea94" />
+<img width="700" alt="image" src="assets/sewio-rtls-02.png" />
 
 
 

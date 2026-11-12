@@ -16,26 +16,26 @@ https://marvelmind.com/download
 
 After download you don't have to install there is an portable version
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/02299415-c4c6-47d3-a96d-53eb868168ea" />
+<img width="800" alt="image" src="assets/marvelmind-01.png" />
 
 3. Upadte Firmware is requried
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/504ae159-373c-44db-97cf-d6b9c5d950fc" />
+<img width="800" alt="image" src="assets/marvelmind-02.png" />
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/48613b08-8bcc-4b80-84b5-ac1e067f6799" />
+<img width="800" alt="image" src="assets/marvelmind-03.png" />
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/dbfb8c51-9a8f-48b8-88c5-6ba1cc01456e" />
+<img width="800" alt="image" src="assets/marvelmind-04.png" />
 
 4. After setup and reseting devices, click on adresses to restart devices.
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/2da2eb94-a689-4a4d-8bf8-33c7cc61faa6" />
+<img width="800" alt="image" src="assets/marvelmind-05.png" />
 
 # Setup of editor
 
 Most of the work is on youtube tutorial, but the most missleading is axis part. Be carefull there are modes for XZ and XY. If you switch it
 wrong, you will see only one line movement.
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/10a627ac-f7a4-4e6f-8862-bb337567ec11" />
+<img width="400" alt="image" src="assets/marvelmind-06.png" />
 
 
 # Running to Infinity Twin

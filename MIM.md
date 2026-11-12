@@ -291,36 +291,36 @@ Add-LocalGroupMember `
 
 1. Enable Advanced Features
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/64e278b3-6864-4406-81f0-22768e4f1de8" />
+<img width="500" alt="image" src="assets/mim-01.png" />
 
 2. In your domain via properties find security and add your account "_MIMMA"
 
 To add new user follow image below:
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/0fffbd24-726d-4af6-aa1e-dd8f2debb266" />
+<img width="500" alt="image" src="assets/mim-02.png" />
 
 Give user rights to "Replicating Directory Changes"
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/a4a928d8-e292-442f-96fe-1591b78198a7" />
+<img width="500" alt="image" src="assets/mim-03.png" />
 
 It's important to press **Apply**
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/f9edd031-75d2-4220-bfe9-474556223613" />
+<img width="500" alt="image" src="assets/mim-04.png" />
 
 3. Delegation of roles
 
 To be hones, I have no idea where to click in the hierarchy. In tutorial of Trey Greenwell, he clicked on "Main office" which he has as his own "Organizational Unit", but it's probably something of his own creation...
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/f475ac8e-b060-4a49-ade6-b7b7826bbe24" />
+<img width="500" alt="image" src="assets/mim-05.png" />
 
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/d4b94c75-49f1-439c-8a2c-ffcd4128e4dd" />
+<img width="500" alt="image" src="assets/mim-06.png" />
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/b81c54b7-78a2-41a8-985e-21bd7b0fbfb9" />
+<img width="500" alt="image" src="assets/mim-07.png" />
 
 Trey selected following:
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/c3b78c42-cb3e-44e9-a1e4-cb19da0f680f" />
+<img width="500" alt="image" src="assets/mim-08.png" />
 
 
 
@@ -355,7 +355,7 @@ The Metaverse contains MIM's unified representation of the identity.
 
 This distinction is critical. Suppose you have an HR SQL database and Active Directory. MIM maintains a Connector Space (CS) for each Management Agent:
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/d10edced-e690-4161-9c50-651747bb5c3b" />
+<img width="500" alt="image" src="assets/mim-09.png" />
 
 The Connector Space represents objects as MIM sees them in a particular connected system.
 
@@ -378,13 +378,13 @@ In Active Directory, both **Security Groups** and **Distribution Groups** can co
 
 Go for Tools/Options
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/1fae057f-ab6d-4558-aa2d-5cc570392a32" />
+<img width="500" alt="image" src="assets/mim-10.png" />
 
 Configure:
 - Enable Synchronization Rule Provisioning - **Provisioning** means, “When an object exists in the Metaverse, should MIM create a corresponding object in another Management Agent's Connector Space?”
 - Enable Password Synchronization
 
-<img width="794" height="626" alt="image" src="https://github.com/user-attachments/assets/bf3e1270-985e-42d7-a217-86f983c58263" />
+<img width="794" height="626" alt="image" src="assets/mim-11.png" />
 
 ## Enable Synchronization Rule Provisioning
 
@@ -400,13 +400,13 @@ Enable Password Synchronization allows MIM Synchronization Service to participat
 
 Operations contain history of synchronizations which happened in the system.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/ad333f23-a792-46c7-97b1-409bac0ce70a" />
+<img width="500" alt="image" src="assets/mim-12.png" />
 
 ## Creation of management agent
 
 They are a little agnets that connects data sources with identity manager. It takes data and sends data to data sources when data is modified in the data source like active directory. It will pull it into identity manager and when something changes what needs to go to active directory it`ll send it over to it.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/131d4df5-e210-4fe5-b7ee-77f393114725" />
+<img width="500" alt="image" src="assets/mim-13.png" />
 
 
 Process of moving data is caled **synchronization**.
@@ -422,44 +422,44 @@ From tutorial:
 
 ## Agent creation
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/e2ec273e-82c7-47cd-a831-5ab9188a1790" />
+<img width="500" alt="image" src="assets/mim-14.png" />
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/326b9d33-dc76-4cde-ab76-ed677e832d47" />
+<img width="500" alt="image" src="assets/mim-15.png" />
 
 For selecting only specific container of influence:
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/79d30953-28f4-4aa8-a96a-2108de821b4d" />
+<img width="500" alt="image" src="assets/mim-16.png" />
 
 Select which object types you want to synchronize:
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/3989b82b-1f64-4f8b-a75a-5b913f742911" />
+<img width="500" alt="image" src="assets/mim-17.png" />
 
 Than you select what attributes you want to sync:
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/77e60693-eba1-43fc-ba8b-17c334052147" />
+<img width="500" alt="image" src="assets/mim-18.png" />
 
 In deprovisioning you can't check "stage a delete" because it will delete in AD.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/5b628a33-7da5-4834-b176-1c7ad32109e0" />
+<img width="500" alt="image" src="assets/mim-19.png" />
 
 
 ## Creation of MIM Service
 
 (When claude installed it for myself automatically I did nothing.
 
-<img width="903" height="222" alt="image" src="https://github.com/user-attachments/assets/d909ee6a-77b2-48f8-abf9-ba6e30ff35df" />
+<img width="903" height="222" alt="image" src="assets/mim-20.png" />
 
 For manual install select **FIM service management agent**
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/6b3d02df-fa32-4eb7-adbe-87e8a58b7945" />
+<img width="500" alt="image" src="assets/mim-21.png" />
 
 Enter the credentials.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/79cd2f8a-e1e9-4b5d-812b-eb8620f388ce" />
+<img width="500" alt="image" src="assets/mim-22.png" />
 
 If you have problem with connection of database, test:
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/bb6849da-50d7-457c-bdd5-a32bed3f2504" />
+<img width="500" alt="image" src="assets/mim-23.png" />
 
 
 
@@ -469,13 +469,13 @@ If you have problem with connection of database, test:
 
 When deleting users there can be orphans visible. You can delete them by enabling in DC "View\Advanced Features" and than right clicking on properties.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/c9b468ac-1c92-4c21-8e94-0259ba78794a" />
+<img width="500" alt="image" src="assets/mim-24.png" />
 
 You will find something like "S-I-24141..."
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/cb3eab8b-5d27-4977-96b3-c2e985b8da77" />
+<img width="500" alt="image" src="assets/mim-25.png" />
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/76947f08-0779-45f4-96f7-426a26b1cb18" />
+<img width="500" alt="image" src="assets/mim-26.png" />
 
 
 

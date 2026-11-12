@@ -33,11 +33,11 @@ Reopen XCode
 
 When you have windwos keyboard I think layout should look like this:
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/6f5472e0-b688-4e2b-8519-072d103ab230" />
+<img width="500" alt="image" src="assets/macos-01.png" />
 
 MacBook keyboard like windows:
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/fd92177b-b164-4b57-9015-3c1937531845" />
+<img width="500" alt="image" src="assets/macos-02.png" />
 
 # Brew
 

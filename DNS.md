@@ -12,7 +12,7 @@ Mac/Linux:
 /etc/hosts
 ```
 
-<img width="478" height="116" alt="image" src="https://github.com/user-attachments/assets/4411c40a-0dc3-45c0-8532-5ac12792a40e" />
+<img width="478" height="116" alt="image" src="assets/dns-01.png" />
 
 
 After it call

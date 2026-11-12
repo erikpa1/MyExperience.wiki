@@ -17,7 +17,7 @@ https://www.youtube.com/watch?v=3Kq1MIfTWCE&t=33637s&ab_channel=freeCodeCamp.org
 
 `ls -la`
 
-<img width="385" height="134" alt="image" src="https://github.com/user-attachments/assets/52e5355d-991f-4bc4-9081-fbe6a72b3f64" />
+<img width="385" height="134" alt="image" src="assets/ethnical-hacking-kali-linux-01.png" />
 
 Creat new file with predefined text:
 

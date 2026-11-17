@@ -28,6 +28,10 @@ This wiki contains my experience, with software and different technologies, basi
 * [[N8N]]
 * [[Pytorch]]
 
+## Coding stacks
+
+* [[dotnet]]
+
 ## Hardware
 
 * [[Nvidia Jetson Orin]]

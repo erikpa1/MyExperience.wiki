@@ -1,3 +1,13 @@
+# Add ignored files and folders for search
+
+For ZED settings in .zed/settings.json add:
+
+```json
+{
+  "file_scan_inclusions": ["**/local.settings.json"]
+}
+```
+
 # LSP Problems and support
 
 ## Golang

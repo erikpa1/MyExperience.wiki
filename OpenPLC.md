@@ -89,3 +89,10 @@ Now lets try if system is working:
 system ctl status openplc
 ```
 
+If system is running you can now go to the webpage on another device.
+
+For new Pi you have to install hardware driver:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/a49f900b-5aec-4b5e-9810-daceccda77b1" />
+
+

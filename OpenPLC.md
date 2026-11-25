@@ -6,10 +6,15 @@ https://www.youtube.com/watch?v=Il0bCK5Luto&list=PLd2hXTjeemb4yfqnxp-CN20pyPRzm3
 
 ## Glosary
 
+### Symbolics
+
 * I - means input
 * Q - means output
 * X - means digital
 
+### Modbus
+
+Modbus is SCADA protocol which manages multiple PLC in one PLC.
 
 
 ## Editor

@@ -10,7 +10,13 @@ For runtime best way is use docker below.
 
 # Runtime
 
-Easiest way to install is by using docker.
+OpenPLC usually run on port 8080. And default password and logins are the same: **"openplc"**
+
+For installation go for following:
+
+## Desktop runtime
+
+For desktop emulation you can install OpenPlc runtime via docker.
 
 ```
 docker pull ghcr.io/autonomy-logic/openplc-runtime:latest
@@ -24,4 +30,6 @@ docker run -d \
   ghcr.io/autonomy-logic/openplc-runtime:latest
 ```
 
-OpenPLC usually run on port 8080. And default password and logins are the same: **"openplc"**
+## Raspberry PI
+
+You have to install WirePi for control GPIO pins - without this driver runtime will do nothing.

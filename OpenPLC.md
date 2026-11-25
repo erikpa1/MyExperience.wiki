@@ -1,8 +1,12 @@
 # Basics
 
-Editor
+## Editor
 
-Runtime
+Editor can be downloaded via webpage URL without problem.
+
+## Runtime
+
+For runtime best way is use docker below.
 
 # Runtime
 

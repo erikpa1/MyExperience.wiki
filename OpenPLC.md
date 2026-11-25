@@ -32,4 +32,4 @@ docker run -d \
 
 ## Raspberry PI
 
-You have to install WirePi for control GPIO pins - without this driver runtime will do nothing.
+You have to install **wiringrpi** for control GPIO pins - without this driver runtime will do nothing.

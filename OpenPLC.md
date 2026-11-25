@@ -4,6 +4,14 @@ This tutorial is made from tutorial series directly from OpenPLC youtube channel
 
 https://www.youtube.com/watch?v=Il0bCK5Luto&list=PLd2hXTjeemb4yfqnxp-CN20pyPRzm3sJh&index=2
 
+## Glosary
+
+I - means input
+Q - means output
+X - means digital
+
+
+
 ## Editor
 
 Editor can be downloaded via webpage URL without problem.
@@ -95,4 +103,9 @@ For new Pi you have to install hardware driver:
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/a49f900b-5aec-4b5e-9810-daceccda77b1" />
 
+It will rebuild, recompile to enable OpenPLC runtime.
+
+### Inputs outputs scheme
+
+%IX.0.0 - %IX.0.7 means Gpio Pins from 0 to 7
 

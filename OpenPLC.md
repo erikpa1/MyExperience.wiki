@@ -10,7 +10,7 @@ For runtime best way is use docker below.
 
 # Runtime
 
-OpenPLC usually run on port 8080. And default password and logins are the same: **"openplc"**
+OpenPLC usually run on port 8080. And default password and logins are the same: **"openplc"**. But on docker it can run in different configuration and port.
 
 For installation go for following:
 

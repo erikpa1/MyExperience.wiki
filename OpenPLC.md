@@ -6,6 +6,8 @@ Runtime
 
 # Runtime
 
+Easiest way to install is by using docker.
+
 ```
 docker pull ghcr.io/autonomy-logic/openplc-runtime:latest
 
@@ -17,3 +19,5 @@ docker run -d \
   -v openplc-runtime-data:/var/run/runtime \
   ghcr.io/autonomy-logic/openplc-runtime:latest
 ```
+
+OpenPLC usually run on port 8080. And default password and logins are the same: **"openplc"**

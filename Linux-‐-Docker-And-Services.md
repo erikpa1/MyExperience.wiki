@@ -144,7 +144,7 @@ When you copy executable with ssh you have to add it separate permissions. But w
 ## Permanent solution - not tested
 
 ```bash
-sudo chown -R azureadmin:azureadmin /home/azureadmin/infinity_twin_release
-chmod 755 /home/azureadmin/infinity_twin_release
-chmod +x /home/azureadmin/infinity_twin_release/main
+sudo chown -R [USERNAME]:[USERNAME]/home/azureadmin/infinity_twin_release
+chmod 755 /home/[USERNAME]/infinity_twin_release
+chmod +x /home/[USERNAME]/infinity_twin_release/main
 ```

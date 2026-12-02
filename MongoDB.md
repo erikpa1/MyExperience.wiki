@@ -139,6 +139,10 @@ mongodump --out ~/mongo_backup_$(date +%F)
 
 2. Make sure the FCV is 7.0
 
+CV = Feature Compatibility Version.
+
+It tells MongoDB which version's features and on-disk behavior the cluster is allowed to use, independently of the MongoDB binary version.
+
 ```bash
 mongosh --eval 'db.adminCommand({getParameter:1, featureCompatibilityVersion:1})'
 mongosh --eval 'db.adminCommand({setFeatureCompatibilityVersion:"7.0"})'

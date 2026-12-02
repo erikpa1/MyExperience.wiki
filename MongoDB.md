@@ -128,4 +128,69 @@ db.collection.updateMany(
 )
 ```
 
+# Mongo versions migration
+## MacOs
+
+1. Back up the data
+
+```bash
+mongodump --out ~/mongo_backup_$(date +%F)
+```
+
+2. Make sure the FCV is 7.0
+
+```bash
+mongosh --eval 'db.adminCommand({getParameter:1, featureCompatibilityVersion:1})'
+mongosh --eval 'db.adminCommand({setFeatureCompatibilityVersion:"7.0"})'
+```
+
+3. Upgrade to 8.0
+
+```bash
+brew services stop mongodb-community@7.0
+brew unlink mongodb-community@7.0
+brew install mongodb/brew/mongodb-community@8.0
+brew services start mongodb-community@8.0
+mongosh --eval 'db.adminCommand({setFeatureCompatibilityVersion:"8.0", confirm:true})'
+```
+
+4. Upgrade to 9.0
+
+```bash
+brew services stop mongodb-community@8.0
+brew unlink mongodb-community@8.0
+brew install mongodb/brew/mongodb-community
+brew services start mongodb-community
+mongod --version
+mongosh --eval 'db.adminCommand({setFeatureCompatibilityVersion:"9.0", confirm:true})'
+```
+
+All versions share /opt/homebrew/etc/mongod.conf and the same data directory, so nothing needs to be migrated by hand. If a service doesn't start, check /opt/homebrew/var/log/mongodb/mongo.log.
+
+5. Clean up (once everything works)
+
+```bash
+brew uninstall mongodb-community@7.0 mongodb-community@8.0
+```
+
+6. Upgrade to 9.0
+
+```bash
+brew services stop mongodb-community@8.0
+brew unlink mongodb-community@8.0
+brew install mongodb/brew/mongodb-community
+brew services start mongodb-community
+mongod --version
+mongosh --eval 'db.adminCommand({setFeatureCompatibilityVersion:"9.0", confirm:true})'
+
+```
+
+All versions share /opt/homebrew/etc/mongod.conf and the same data directory, so nothing needs to be migrated by hand. If a service doesn't start, check /opt/homebrew/var/log/mongodb/mongo.log.
+
+7. Clean up (once everything works)
+
+```bash
+brew uninstall mongodb-community@7.0 mongodb-community@8.0
+```
+
 

@@ -101,6 +101,22 @@ Restart nginx:
 nginx -t && systemctl reload nginx
 ```
 
+## Nginx logging
+
+### Exclude logging path
+
+```nginx
+
+# Under HTML
+
+    map $uri $loggable {
+        /api/<YOUR_PATH> 0;
+        default             1;
+    }
+
+```
+
+
 
 # Caddy
 

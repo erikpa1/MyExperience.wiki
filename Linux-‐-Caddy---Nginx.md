@@ -107,7 +107,7 @@ nginx -t && systemctl reload nginx
 
 ```nginx
 
-# Under HTML
+# Under http
 
     map $uri $loggable {
         /api/<YOUR_PATH> 0;

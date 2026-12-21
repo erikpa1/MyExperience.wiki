@@ -114,6 +114,10 @@ nginx -t && systemctl reload nginx
         default             1;
     }
 
+# Under server
+
+access_log logs/access.log combined if=$loggable;; 
+
 ```
 
 
